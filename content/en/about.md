@@ -22,8 +22,6 @@ Course participants may take templates, commands and scripts from this book and 
 
 Anything beyond this, e.g. publishing an adapted version, only after asking the author.
 
-Versions of this book published under CC BY-SA 4.0 up to 6 December 2026 remain under that licence.
-
 The English version is machine-translated and reviewed by the author. German is the authoritative version.
 
 The content on data protection and youth protection is not legal advice.

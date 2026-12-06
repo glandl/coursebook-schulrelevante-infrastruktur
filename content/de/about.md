@@ -22,8 +22,6 @@ Teilnehmende einer Lehrveranstaltung dürfen Vorlagen, Befehle und Skripte aus d
 
 Alles, was darüber hinausgeht, z. B. eine Veröffentlichung einer bearbeiteten Fassung, nur nach Rückfrage beim Autor.
 
-Fassungen dieses Buchs, die bis zum 06.12.2026 unter CC BY-SA 4.0 veröffentlicht wurden, bleiben unter dieser Lizenz.
-
 Die englische Version ist maschinell übersetzt und vom Autor geprüft. Deutsch ist die maßgebliche Fassung.
 
 Die Inhalte zu Datenschutz und Jugendschutz sind keine Rechtsberatung.
