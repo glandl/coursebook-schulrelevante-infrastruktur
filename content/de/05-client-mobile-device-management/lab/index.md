@@ -32,7 +32,7 @@ Die Teams 4 (Dateifreigaben) und 5 (Drucken) kennen sich aus Kapitel 4 am besten
 
 Eine Schule **ohne ID Push** legt ihre Konten selbst an: Die Schulverwaltung exportiert eine Liste, ein Skript legt daraus Konten und Gruppen an. Genau das macht Team 3 jetzt in **beiden** Domänen. Wie ID Push diesen Schritt ersetzen würde, zeigt die Lehrperson in der [Demo]({{% relref "demo" %}}).
 
-Die Lehrperson hat die Datei `konten.csv` auf beide Domänencontroller kopiert: `C:\Labor\konten.csv` auf `10.50.13.12` und `/srv/labor/konten.csv` auf `10.50.13.23`. Sie sieht so aus (alle Namen erfunden):
+Die Lehrperson hat die Datei `konten.csv` auf beide Domänencontroller kopiert: `C:\Labor\konten.csv` auf `10.50.13.12` und `/srv/labor/konten.csv` auf `10.50.13.23`. Die vollständige Datei mit 38 erfundenen Konten (Klassen 1A, 1B, 2A, Lehrende, Verwaltung) gibt es hier zum Herunterladen: [konten.csv](konten.csv). So beginnt sie (Auszug, alle Namen erfunden):
 
 ```text
 Benutzername;Vorname;Nachname;Rolle;Klasse

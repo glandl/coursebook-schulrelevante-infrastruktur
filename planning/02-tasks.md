@@ -76,7 +76,7 @@ One chapter per about two weeks, each ready a few days before its session. Each 
     5. **ch5 demo page (Intune):** one sentence that the same policy exists for Chromebooks in the Google Admin console (link to the guide). No new lab part.
     6. **ch6 `theory.md` section 4** (and the ch5 demo page instead of homework part C): align the opt-out wording with step 1. Add as a processing-register point: on Chromebooks the school stores the parents' private Gmail addresses, which is an extra data category with an update twice a year.
     7. EN: later, together with the EN mirror after author review.
-  - [ ] Lecturer: copy `planning/proxmox/konten.csv` (sample with 38 fictional accounts: 5 teachers, 2 admin staff, classes 1A/1B/2A; includes all accounts the lab names) to `C:\Labor\` on `.12` and `/srv/labor/` on `.23`
+  - [ ] Lecturer: copy `content/de/05-client-mobile-device-management/lab/konten.csv` (master copy, also downloadable from the lab page; sample with 38 fictional accounts: 5 teachers, 2 admin staff, classes 1A/1B/2A; includes all accounts the lab names) to `C:\Labor\` on `.12` and `/srv/labor/` on `.23`
   - [ ] Lecturer, demo prep: Bildungsportal school area with ID Push without real names; Entra Cloud Sync agent installable on `.12` (outbound internet via `.254`) into the Intune trial tenant; screenshots as insurance
   - [x] Preparation checklist: Next-Exam 2.1.3 teacher **and** student app for 14.12. (2026-12-06; check the version string, third-party listings show 2.1.0.x)
   - [ ] Lecturer: check AD DS `.12` and Samba AD `.23` still run after the block; domain-joined test clients

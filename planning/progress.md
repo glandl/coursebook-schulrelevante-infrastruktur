@@ -149,3 +149,4 @@ After an author review session (see `01-decisions.md`, "Rights lab, demos and IT
 - Beilage 2 "Vorgaben zum IT-Sicherheitskonzept" read; ch6 theory §6 now lists the six minimum measures; capstone section 5, security-review items 11/12, documentation mapping and sources updated.
 - Chapter 4 (DE/EN) documentation and presentation now refer to the Gymnasium Musterstadt.
 - Sample `planning/proxmox/konten.csv` with 38 fictional accounts.
+- `konten.csv` moved into the ch5 lab page bundle (`lab/index.md` + `lab/konten.csv`) so students can download it; this is the only copy.
