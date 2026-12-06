@@ -32,7 +32,7 @@ Jedes Rollenteam schreibt **ein gemeinsames Runbook** für seine Rolle. Es besch
 5. **Abnahmetests** vom Testclient aus, mit Ergebnis (Ausgabe als Text, mindestens ein Screenshot pro Welt).
 6. **Integration und Kombination** (Einheit 2): Was musste mit welchem Team abgestimmt werden, welche Kombination Windows und Linux habt ihr getestet, mit welchem Ergebnis?
 7. **Probleme und Lösungen:** Mindestens zwei echte Probleme mit Ursache und Lösung.
-8. **Vergleich Windows und Linux** als Tabelle: Aufwand (Anzahl Schritte, Zeit), Lizenzkosten, Abhängigkeit vom Hersteller, Weiterentwicklung, Datenschutz, Eignung für ein Lehrenden-Team. Mit **einer Empfehlung** für die *Mittelschule Musterstadt* und kurzer Begründung.
+8. **Vergleich Windows und Linux** als Tabelle: Aufwand (Anzahl Schritte, Zeit), Lizenzkosten, Abhängigkeit vom Hersteller, Weiterentwicklung, Datenschutz, Eignung für ein Lehrenden-Team. Mit **einer Empfehlung** für die *Gymnasium Musterstadt* und kurzer Begründung.
 9. **Quellen:** die verwendeten offiziellen Dokumentationen.
 
 **Persönliche Reflexion** (`reflexion.md`, je Person ca. 150–250 Wörter): Was hast du selbst gemacht, was hat dich überrascht, welche Welt würdest du an deiner Schule betreuen wollen und warum?

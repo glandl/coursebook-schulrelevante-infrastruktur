@@ -32,7 +32,7 @@ Each role team writes **one shared runbook** for its role. It describes how to s
 5. **Acceptance tests** from the test client, with the result (output as text, at least one screenshot per world).
 6. **Integration and combination** (session 2): what had to be agreed with which team, which Windows–Linux combination did you test, with what result?
 7. **Problems and solutions:** at least two real problems with cause and solution.
-8. **Windows vs. Linux comparison** as a table: effort (number of steps, time), licence costs, vendor dependence, further development, data protection, suitability for a team of teachers. With **one recommendation** for *Mittelschule Musterstadt* and a short justification.
+8. **Windows vs. Linux comparison** as a table: effort (number of steps, time), licence costs, vendor dependence, further development, data protection, suitability for a team of teachers. With **one recommendation** for *Gymnasium Musterstadt* and a short justification.
 9. **Sources:** the official documentation you used.
 
 **Personal reflection** (`reflection.md`, approx. 150–250 words per person): what did you do yourself, what surprised you, which world would you want to look after at your school, and why?

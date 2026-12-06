@@ -30,8 +30,8 @@ Linux-Welt (`.21`–`.28`): **optional**, wer früher fertig ist. Befehle in der
 | 8 | **Updates:** letzte Installation nicht älter als ein Monat | `Get-HotFix \| Sort-Object InstalledOn -Descending \| Select-Object -First 3` | `apt list --upgradable` |
 | 9 | **Virenschutz** aktiv und aktuell | `Get-MpComputerStatus \| Select-Object RealTimeProtectionEnabled, AntivirusSignatureLastUpdated` | – |
 | 10 | **Berechtigungen aus Kapitel 5:** keine Freigabe und kein Ordner mit *Jeder*/*Benutzer* – Ändern, Abgabeordner nicht auflistbar | `Get-SmbShareAccess -Name Klassen`, `icacls C:\Freigaben\Klassen\1A\Abgabe` | `testparm -s`, `getfacl /srv/freigaben/klassen/1a/abgabe` |
-| 11 | **Mehrfaktor-Anmeldung** für privilegierte Zugänge, die aus dem Internet erreichbar sind (BMB-Sicherheitskonzept) | Ist der Server aus dem Internet erreichbar? Welche Administratorkonten gibt es? (im Labor: nein; Antwort begründen) | ebenso |
-| 12 | **Datensicherung** am Standort, Wiederherstellung geübt (BMB-Sicherheitskonzept) | Gibt es eine Sicherung außer dem Proxmox-Snapshot? (`Get-WindowsFeature Windows-Server-Backup`) | Gibt es eine Sicherung von `/etc` und den Daten? |
+| 11 | **Mehrfaktor-Anmeldung** für privilegierte Zugänge, die aus dem Internet erreichbar sind; **Notfallkonto** im Kennwortmanager oder Safe der Schulleitung (BMB-Sicherheitskonzept) | Ist der Server aus dem Internet erreichbar? Welche Administratorkonten gibt es, wo wäre das Notfallkonto hinterlegt? (im Labor: nicht erreichbar; Antwort begründen) | ebenso |
+| 12 | **Datensicherung** auf einem getrennten System, überwacht, mit Anleitung zur Wiederherstellung (BMB-Sicherheitskonzept) | Gibt es eine Sicherung außer dem Proxmox-Snapshot? (`Get-WindowsFeature Windows-Server-Backup`) | Gibt es eine Sicherung von `/etc` und den Daten? |
 | 13 | **Dokumentation** vorhanden und aktuell (BMB-Vorgaben zur IT-Dokumentation) | Steht der Server mit IP, Software und Aufbewahrungsort der Zugangsdaten in eurer Schul-IT-Dokumentation (Hausaufgabe 5)? | ebenso |
 
 **Ergebnis je Team** (in die gemeinsame Tabelle der Lehrperson und ins eigene Portfolio):

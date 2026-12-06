@@ -44,7 +44,7 @@ Kurz zur Einordnung: Die Geräte der Geräteinitiative müssen mit einem **MDM**
 1. Die Gruppe `Geraete-5-Schulstufe`.
 2. Ein **Konfigurationsprofil** für Windows mit dem **Einstellungskatalog**, Kategorie *Microsoft Edge*, mit den Kinderschutz-Einstellungen aus der Tabelle unten.
 3. Die Zuweisung an die Gruppe, und an einem vorbereiteten Gerät bzw. an Screenshots, was nach der Aufnahme (*Enrollment*) passiert: Profil kommt an, Gerät meldet *konform*.
-4. Wo Eltern den Kinderschutz abschalten und was das für die Gerätegruppen heißt (siehe [Theorie]({{% relref "theory" %}}#5-technischer-kinderschutz)).
+4. Opt-out der Eltern: Wie kommt ein Gerät aus der Kinderschutz-Gruppe, automatisch über das Bildungsportal oder von Hand nach einer Mail an die Schule (siehe [Theorie]({{% relref "theory" %}}#5-technischer-kinderschutz))? Die Lehrperson nimmt ein Testgerät von Hand aus der Gruppe und zeigt, wo die Änderung sichtbar wird. Dieselbe Richtlinie gibt es für Chromebooks in der Google Admin-Konsole.
 
 Die Testgrenzen des Mandanten (Lizenzen, Laufzeit) zeigt der Assistent beim Anlegen an **(ungeprüft:** laut Planung ca. 90 Tage).
 

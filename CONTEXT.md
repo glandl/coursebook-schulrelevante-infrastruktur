@@ -59,7 +59,7 @@ The BMB programme for running exams on locked-down student devices; Next-Exam is
 _Avoid_: Next-Exam (when meaning the programme), exam mode
 
 **Technischer Kinderschutz**:
-The technical measures (web filter, blocked app installation) enforced through MDM on devices from the device initiative, which guardians can switch off in the Bildungsportal.
+The technical measures (web filter, blocked app installation) enforced through MDM on devices from the device initiative. Guardians can opt their child out: automatically in the Bildungsportal if the school set up the automatic path, otherwise by a mail to the school, after which the school's IT manager removes the child from the Kinderschutz group by hand.
 _Avoid_: Jugendschutzfilter, child safety (when meaning pedagogical or legal child protection)
 
 ## Rights and documentation block

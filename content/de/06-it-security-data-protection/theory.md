@@ -55,8 +55,9 @@ Jeder Pfeil ist eine Frage für das Verzeichnis: Welche Datenkategorien? Wer ist
 
 Technisch ist der Kinderschutz eine MDM-Richtlinie (siehe [Kapitel 5]({{% relref "/05-client-mobile-device-management/theory" %}}#5-technischer-kinderschutz)). Rechtlich ist er eine **Entscheidung über ein Kind**:
 
-- Der Kinderschutz ist auf den Geräten der Geräteinitiative **standardmäßig aktiv**. **Erziehungsberechtigte** können bestimmte Einstellungen im Bildungsportal **abschalten**, die Schule wird benachrichtigt (laut Elterninformation von BMB und OeAD).
+- Der Kinderschutz ist auf den Geräten der Geräteinitiative **standardmäßig aktiv**. **Erziehungsberechtigte** können ihn für ihr Kind **abwählen**. Hat die Schule den automatischen Weg eingerichtet, geht das **über das Bildungsportal** ohne Zutun der Schule. Sonst bekommt die Schule eine **Mail** und die IT-Managerin bzw. der IT-Manager nimmt das Kind von Hand aus der Kinderschutz-Gruppe. Die Entscheidung treffen in beiden Fällen die Eltern, nicht die Schule.
 - Die Schule **dokumentiert**, welche Geräte in welchem Zustand sind (Gerätegruppen, Änderungsprotokoll) und informiert die Lehrenden so weit, wie es für den Unterricht nötig ist, nicht mehr.
+- Beim manuellen Weg verarbeitet die Schule **zusätzliche Daten**: die Opt-out-Mails und, je nach Plattform, weitere Angaben (beim Chromebook z. B. private Mail-Adressen der Eltern auf der Liste der erlaubten Konten). Auch das gehört ins Verarbeitungsverzeichnis, mit Löschfrist.
 - Filterprotokolle (welche Seiten blockiert wurden) sind **personenbezogene Daten von Kindern**. Ob sie überhaupt anfallen, wer sie sehen darf und wann sie gelöscht werden, gehört ins Verarbeitungsverzeichnis.
 - Der Kinderschutz ersetzt nicht die Aufsichtspflicht und nicht die Medienbildung (Fach *Digitale Grundbildung*).
 
@@ -90,7 +91,18 @@ Damit die Bildungsdirektionen Schulen bei Störungen und Sicherheitsvorfällen s
 
 **Dokumentation:** Die Beilage „Vorgaben zur IT-Dokumentation (Version 1.0)“ gibt die Gliederung vor: **1 Allgemein** (Schulkennzahl, Kontakte, Domänennamen, MDM-Gerätetyp), **2 Netzwerk** (Raumplan mit Verkabelung, Firewall/Router, VLANs, Provider, Topologie, Portbelegung), **3 Domänendienste** (je Dienst ausführender Server und Software, u. a. Anmeldedienst, DHCP, DNS, Druckerserver, AD-Gruppenrichtlinien, Skripte), **4 Hardwaretypen** (je Gerät IP, Raum, Modell und der **Aufbewahrungsort** der Zugangsdaten, nie die Zugangsdaten selbst). Zugriff haben die IT-Manager/innen, je nach Zuständigkeit die IT-Systembetreuung und im Anlassfall die Schulleitung. Eure [Hausaufgabe 5]({{% relref "/05-client-mobile-device-management/homework" %}}) ist ein Entwurf genau dieser Dokumentation.
 
-**IT-Sicherheitskonzept** (mindestens): **Mehrfaktor-Anmeldung** für alle privilegierten Zugänge, die aus dem Internet erreichbar sind; **Hardware-Firewall und Webfilter** gegen Schadsoftware und ungeeignete Inhalte; **Datensicherung** der für den Schulalltag nötigen Systeme am Standort. Die zweite Beilage des Rundschreibens („Vorgaben zum IT-Sicherheitskonzept“) präzisiert das **(ungeprüft:** Inhalt der Beilage noch nicht ausgewertet).
+**IT-Sicherheitskonzept:** Die zweite Beilage des Rundschreibens („Vorgaben zum IT-Sicherheitskonzept“, Version 1.0) nennt Mindestmaßnahmen in zwei Gruppen:
+
+| Gruppe | Maßnahme | Was verlangt wird |
+|---|---|---|
+| Technisch | **Netzsegmentierung** | Das **Verwaltungsnetz** ist vom pädagogischen Netz getrennt, logisch über VLANs oder physisch. |
+| Technisch | **Mehrfaktor-Anmeldung** | für alle **privilegierten Konten**, die aus dem Internet erreichbar sind. Ein **Notfallkonto** nach Empfehlung des Herstellers, aufbewahrt im Kennwortmanager und/oder im Safe der Schulleitung. |
+| Technisch | **Hardware-Firewall mit Webfilter** | Die Grundkonfiguration des Filters sichert den **Jugendschutz** und einen eingeschränkten, geschützten Zugriff von außen. |
+| Technisch | **Datensicherung** | auf einem **getrennten System**; Statusmeldungen werden protokolliert und überwacht; gesichert werden mindestens **ein Domänencontroller** sowie die administrativen und die relevanten pädagogischen Daten; eine **Anleitung zur Wiederherstellung** ist Teil des Konzepts. |
+| Organisatorisch | **IT-Nutzungsordnung** | als Teil der **Hausordnung**: Nutzung des Schulnetzes und des Internetzugangs. |
+| Organisatorisch | **Bewusstseinsbildung** | wiederkehrend für Verwaltungspersonal und Lehrende (Konferenzen, Dienstbesprechungen); die Schulleitung lädt zu Schulungen ein. Mehrfaktor-Anmeldung wird Verwaltung und Lehrenden generell empfohlen, für datensensible Anwendungen ist sie **verpflichtend**. |
+
+Vieles davon habt ihr im Kurs schon gebaut: VLANs ([Kapitel 3]({{% relref "/03-networking-2" %}})), Server und Rollen ([Kapitel 4]({{% relref "/04-server-administration" %}})), Berechtigungen ([Kapitel 5]({{% relref "/05-client-mobile-device-management/lab" %}})). Die [Sicherheitsprüfung]({{% relref "security-review" %}}) zeigt, was im Labor davon fehlt.
 
 **Sicherheitsvorfall:** Ein Vorfall liegt vor, wenn unautorisiert auf ein IT-System zugegriffen wurde oder Vertraulichkeit, Verfügbarkeit oder Integrität von Daten, Diensten oder Systemen beeinträchtigt ist. Dann sind das **Referat für IT-Systembetreuung** und die bzw. der **Datenschutzbeauftragte umgehend** zu informieren. Unabhängig davon gilt die Meldepflicht an die Datenschutzbehörde nach Art. 33 DSGVO.
 

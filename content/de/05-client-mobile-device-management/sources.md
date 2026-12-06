@@ -10,7 +10,7 @@ Primärquellen, Sekundärquellen sind gekennzeichnet. Stand der Recherche: Dezem
 - BMB: [Bildungsportal (bildung.gv.at)](https://www.bildung.gv.at)
 - BMB: [Infobox des Bildungsportals](https://bip.gv.at/infobox) (technische Dokumentation, auch zu ID Push)
 - BMB: [Rundschreiben 12/2023 – Identitätsmanagement und SingleSignOn gemäß § 6 IKT-Schulverordnung](https://rundschreiben.bmbwf.gv.at/download/2023_12.pdf)
-- BMB: [Rundschreiben 29/2024 – Neuerungen im Bereich IT-Standardisierung sowie IT-Beschaffungen; Vorgehen bei Security-Vorfall](https://rundschreiben.bmbwf.gv.at/download/2024_29.pdf) mit [Beilage „Vorgaben zur IT-Dokumentation (Version 1.0)“](https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage1_dok.pdf); Neuauflage beim BMB: [IT-Standardisierung: Vorgaben zur IT-Dokumentation](https://www.bmb.gv.at/dam/jcr:64493699-6df1-409d-9761-23c4be4d5382/it_standardisierung_dok.pdf)
+- BMB: [Rundschreiben 29/2024 – Neuerungen im Bereich IT-Standardisierung sowie IT-Beschaffungen; Vorgehen bei Security-Vorfall](https://rundschreiben.bmbwf.gv.at/download/2024_29.pdf) mit Beilagen [„Vorgaben zur IT-Dokumentation (Version 1.0)“](https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage1_dok.pdf) und [„Vorgaben zum IT-Sicherheitskonzept (Version 1.0)“](https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage2_siko.pdf); Neuauflage beim BMB: [IT-Standardisierung: Vorgaben zur IT-Dokumentation](https://www.bmb.gv.at/dam/jcr:64493699-6df1-409d-9761-23c4be4d5382/it_standardisierung_dok.pdf)
 - BMB: [Rundschreiben 1/2024 – Erweiterung des Bildungsportals um einen Amtssignatur-Dienst](https://rundschreiben.bmbwf.gv.at/download/2024_01.pdf)
 - BMB, gehostet bei der Virtuellen PH (Präsentation, Sekundärquelle): [Präsentation „ID Push – das Bildungsportal-Nutzerkonto im Schulnetzwerk verwenden“ (Jänner 2025)](https://www.virtuelle-ph.at/wp-content/uploads/2025/01/2025-01-16.ID-Push.pdf)
 - Beispiel eines Bundeslandes (Vorarlberg, keine BMB-Quelle): [Vorbereitung des lokalen AD für den CCCS](https://docs.vobs.at/books/gerateinitiative-windows/page/vorbereitung-des-lokalen-ad-fur-den-cccs) und [Einbinden des IT-Betreuers in das Bildungsportal](https://docs.vobs.at/books/gerateinitiative-windows/page/einbinden-des-it-betreuers-in-das-bildungsportal)
@@ -18,6 +18,7 @@ Primärquellen, Sekundärquellen sind gekennzeichnet. Stand der Recherche: Dezem
 
 ## Geräteinitiative und Technischer Kinderschutz
 
+- BMB: [Handbuch zum Technischen Kinderschutz (Confluence)](https://bildungsministerium.atlassian.net/wiki/external/M2QyMmNiZTEzYTQ0NDZmYjgwYjY4ODU5YzU2MDcwYmU), Referenz für Einrichtung und Opt-out (Titel und Stand **ungeprüft**)
 - OeAD: [Digitales Lernen – Geräteinitiative](https://digitaleslernen.oead.at)
 - BMB / OeAD: [Elterninformation Kinderschutz – Windows](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Elterinfo_Kinderschutz_Windows_FIN.pdf), [Elterninformation Kinderschutz – iOS](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Elterinfo_Kinderschutz_iOS_FIN.pdf)
 - OeAD: [Für Schulen: Neuerungen beim Kinderschutz auf digitalen Geräten (März 2026)](https://oead.at/de/aktuelles/artikel/2026/03/fuer-schulen-neuerungen-beim-kinderschutz-auf-digitalen-geraeten)

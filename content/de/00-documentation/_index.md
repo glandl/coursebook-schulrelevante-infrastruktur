@@ -40,7 +40,7 @@ Die Techniken dieses Skripts liefern die Bausteine dafür:
 | 2 Netzwerk | Raumplan mit Verkabelung, Firewall/Router, VLANs, Provider, Topologie, Portbelegung | [Netzwerkdiagramme und IP-Pläne]({{% relref "network-diagrams-ip-plans" %}}), [VLAN-Matrizen]({{% relref "vlan-permission-matrices" %}}) |
 | 3 Domänendienste | je Dienst ausführender Server und Software, Konfiguration, AD-Gruppenrichtlinien, Skripte | [Runbooks]({{% relref "runbooks" %}}), [Berechtigungsmatrizen]({{% relref "vlan-permission-matrices" %}}), [Änderungsprotokolle]({{% relref "change-logs" %}}) |
 | 4 Hardwaretypen | je Gerät IP, Raum, Modell, **Aufbewahrungsort** der Zugangsdaten | Adresstabelle aus [IP-Plänen]({{% relref "network-diagrams-ip-plans" %}}) |
-| (Sicherheitskonzept, zweite Beilage) | Mehrfaktor-Anmeldung, Firewall und Webfilter, Datensicherung | [Verarbeitungsverzeichnis und ADRs]({{% relref "processing-register-adr" %}}) (TOM, Begründungen) |
+| (Sicherheitskonzept, zweite Beilage) | Netzsegmentierung, Mehrfaktor-Anmeldung, Firewall und Webfilter, Datensicherung, IT-Nutzungsordnung, Bewusstseinsbildung | [Verarbeitungsverzeichnis und ADRs]({{% relref "processing-register-adr" %}}) (TOM, Begründungen) |
 
 Im Kurs entsteht ein Entwurf dieser Dokumentation in der [Hausaufgabe 5]({{% relref "/05-client-mobile-device-management/homework" %}}) und die überarbeitete Fassung in der [Capstone-Fallstudie]({{% relref "/06-it-security-data-protection/capstone" %}}). Die Regel „keine Geheimnisse im Klartext“ unten steht so auch in den BMB-Vorgaben.
 

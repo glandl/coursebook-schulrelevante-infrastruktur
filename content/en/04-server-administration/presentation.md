@@ -16,7 +16,7 @@ The role presentation is **required** but **not graded**. Its purpose is to show
 | 1 | **The role at a school** in two sentences, with an example from everyday school life |
 | 2–4 | **Live or as screenshots:** an acceptance test in the Windows world and the same test in the Linux world, from the test client |
 | 5 | **One combination** of Windows and Linux that worked (or why not) |
-| 6 | **Comparison and recommendation:** one slide or table with effort, costs, vendor dependence. Which world would you recommend to *Mittelschule Musterstadt*? |
+| 6 | **Comparison and recommendation:** one slide or table with effort, costs, vendor dependence. Which world would you recommend to *Gymnasium Musterstadt*? |
 
 ## Tips
 

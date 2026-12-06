@@ -19,6 +19,7 @@ Primärquellen, Sekundärquellen sind gekennzeichnet. Stand der Recherche: Dezem
 
 - BMB: [Rundschreiben 29/2024 – Neuerungen im Bereich IT-Standardisierung sowie IT-Beschaffungen; Vorgehen bei Security-Vorfall](https://rundschreiben.bmbwf.gv.at/download/2024_29.pdf) (13.10.2024, für Bundesschulen)
 - BMB: [Beilage „Vorgaben zur IT-Dokumentation (Version 1.0)“](https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage1_dok.pdf), Neuauflage: [IT-Standardisierung: Vorgaben zur IT-Dokumentation](https://www.bmb.gv.at/dam/jcr:64493699-6df1-409d-9761-23c4be4d5382/it_standardisierung_dok.pdf)
+- BMB: [Beilage „Vorgaben zum IT-Sicherheitskonzept (Version 1.0)“](https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage2_siko.pdf)
 - BMB: Online-Seite zur IT-Standardisierung, im Rundschreiben genannt als `bmbwf.gv.at/it-standardisierung` (aktuelle Adresse ungeprüft)
 
 ## BMB-Dienste

@@ -142,3 +142,10 @@ After an author review session (see `01-decisions.md`, "Rights lab, demos and IT
 3. Decide the chapter 02 homework deadline (see open items).
 4. Chapter 03 (Networking II): self-study theory (DE master, EN mirror), optional lab with solutions, no homework or graded parts (decision 2026-11-15, see `01-decisions.md`).
 5. Update this file whenever a page changes status.
+
+## Open items closed (2026-12-06)
+
+- Kinderschutz opt-out: two paths (automatic via the Bildungsportal if the school set it up, otherwise mail to the school and manual removal from the Kinderschutz group by the IT manager) in ch5 theory, demo, security, ch6 theory and CONTEXT.md; BMB Confluence manual added to ch5 sources (title unconfirmed).
+- Beilage 2 "Vorgaben zum IT-Sicherheitskonzept" read; ch6 theory §6 now lists the six minimum measures; capstone section 5, security-review items 11/12, documentation mapping and sources updated.
+- Chapter 4 (DE/EN) documentation and presentation now refer to the Gymnasium Musterstadt.
+- Sample `planning/proxmox/konten.csv` with 38 fictional accounts.

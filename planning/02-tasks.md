@@ -58,7 +58,7 @@ One chapter per about two weeks, each ready a few days before its session. Each 
   - [x] DE pages: `_index` (timetable), learning goals, theory (identity chain, device initiative, Technischer Kinderschutz, Eduthek paragraph), lab (simulated ID Push CSV import, GPO incl. Kinderschutz, Intune walkthrough), Linux comparison (`linux.md`, replaces `exercise.md`), documentation task, homework, security, sources (2026-12-06, untested, author review open)
   - [x] **Rework after decision 2026-12-06 ("Rights lab, demos and IT documentation"), done 2026-12-06, untested:** timetable, learning goals, theory (Kontobereitstellung into tenants, permission concept), lab (accounts by script, permissions on folders/shares/printers, GPO maps drive and printer), demo page (ID Push, Entra Cloud Sync, Intune, Kinderschutz GPO), `linux.md` as permission comparison, documentation task (permission matrix + change log), homework (Schul-IT-Dokumentation draft), security, sources
   - [ ] Author review DE ch5; check the facts marked "ungeprüft" (ID Push internals and Samba/OpenLDAP support, Intune trial limits, enrollment flow, eduvidual login)
-  - [ ] **Kinderschutz manuals (planned 2026-12-06):** two manuals the author named, not yet in the book.
+  - [x] **Kinderschutz manuals (planned 2026-12-06, done 2026-12-06; per-platform table and "Basisschutz seit 01.04.2026" left out until the BMB manual is read):** two manuals the author named, not yet in the book.
     - Sources:
       - **BMB manual (Confluence):** https://bildungsministerium.atlassian.net/wiki/external/M2QyMmNiZTEzYTQ0NDZmYjgwYjY4ODU5YzU2MDcwYmU. It renders only with JavaScript, so Claude could not read it. Author: confirm the title and date, or paste the main points.
       - **Chromebook guide (Google Doc):** “Kinderschutz am Chromebook”, https://docs.google.com/document/d/1m1xkriQQb-IP9F0CnBDE92J6ztCjH3bTti0CCloK8JA. It is written by school IT admins (no publisher, no date), so cite it as a labelled practice example, not as a primary source. Its contents:
@@ -69,14 +69,14 @@ One chapter per about two weeks, each ready a few days before its session. Each 
         - Devices: guest mode off, sign-in limited to the school domain, optional night schedule.
         - Opt-out runs **through the school**: a separate OU, or the parents' private Gmail on the allowed-users list.
         - A model letter to parents.
-    1. **Conflict to resolve first:** ch5 theory section 4, ch6 theory section 4, the homework part C and the ch5 security page say parents switch Kinderschutz off **in the Bildungsportal**, based on the OeAD parent info. The Chromebook guide describes an opt-out through the school. Check the BMB manual: is the Bildungsportal route only for some platforms, newer than the guide, or both? Then fix the wording on all four pages.
+    1. **Resolved by the author 2026-12-06:** two opt-out paths. Automatic via the Bildungsportal if the school set it up; otherwise the school gets a mail and the IT manager removes the child from the Kinderschutz group. Wording fixed in ch5 theory/demo/security, ch6 theory, CONTEXT.md. Original note: ch5 theory section 4, ch6 theory section 4, the homework part C and the ch5 security page say parents switch Kinderschutz off **in the Bildungsportal**, based on the OeAD parent info. The Chromebook guide describes an opt-out through the school. Check the BMB manual: is the Bildungsportal route only for some platforms, newer than the guide, or both? Then fix the wording on all four pages.
     2. **ch5 `sources.md`:** add the BMB manual at the top of “Geräteinitiative und Technischer Kinderschutz”. Add the Chromebook guide below it, labelled as a school-authored practice example.
     3. **ch5 `theory.md` section 4:** cite the BMB manual as the reference for what is filtered and blocked. Add a short “per platform” table (Windows/Intune, iPad/MDM, Chromebook/Google Admin): web filter mechanism, app block, how the opt-out works. Use the Chromebook row as the example of a DNS filter (DoH), which shows the limit of the GPO approximation in the lab. Add “Basisschutz verpflichtend seit 01.04.2026” once the BMB manual confirms it.
     4. ~~ch5 homework part A~~: obsolete, the Kinderschutz homework was dropped (decision 2026-12-06).
     5. **ch5 demo page (Intune):** one sentence that the same policy exists for Chromebooks in the Google Admin console (link to the guide). No new lab part.
     6. **ch6 `theory.md` section 4** (and the ch5 demo page instead of homework part C): align the opt-out wording with step 1. Add as a processing-register point: on Chromebooks the school stores the parents' private Gmail addresses, which is an extra data category with an update twice a year.
     7. EN: later, together with the EN mirror after author review.
-  - [ ] Lecturer: copy `konten.csv` (accounts from a school-administration export, format on the lab page, Unix line endings) to `C:\Labor\` on `.12` and `/srv/labor/` on `.23`
+  - [ ] Lecturer: copy `planning/proxmox/konten.csv` (sample with 38 fictional accounts: 5 teachers, 2 admin staff, classes 1A/1B/2A; includes all accounts the lab names) to `C:\Labor\` on `.12` and `/srv/labor/` on `.23`
   - [ ] Lecturer, demo prep: Bildungsportal school area with ID Push without real names; Entra Cloud Sync agent installable on `.12` (outbound internet via `.254`) into the Intune trial tenant; screenshots as insurance
   - [x] Preparation checklist: Next-Exam 2.1.3 teacher **and** student app for 14.12. (2026-12-06; check the version string, third-party listings show 2.1.0.x)
   - [ ] Lecturer: check AD DS `.12` and Samba AD `.23` still run after the block; domain-joined test clients
@@ -85,7 +85,7 @@ One chapter per about two weeks, each ready a few days before its session. Each 
 - [ ] Ch. 6 IT-Sicherheit & Datenschutz plus capstone (14.12) — decision 2026-11-30
   - [x] DE pages: `_index` (timetable), learning goals, theory (legal frame, DPU), Next-Exam lab in pairs, security-review checklist + GUI ACL section (`security-review.md`, replaces `exercise.md`), capstone (updated requirements, ADR on the ID Push target), documentation task (processing-register entry for Next-Exam, part of the capstone), security, sources (2026-12-06, untested, author review open)
   - [x] **Rework after decision 2026-12-06 (done 2026-12-06):** security review without ACL section (+ MFA, backup, documentation), theory + Rundschreiben 29/2024, capstone (README = Schul-IT-Dokumentation, new ADR question, Gymnasium Musterstadt), remove references to the dropped Kinderschutz homework
-  - [ ] Read Beilage 2 of Rundschreiben 29/2024 (“Vorgaben zum IT-Sicherheitskonzept”) and fill the ch6 theory paragraph marked ungeprüft
+  - [x] Read Beilage 2 of Rundschreiben 29/2024 (“Vorgaben zum IT-Sicherheitskonzept”) and fill the ch6 theory paragraph marked ungeprüft (done 2026-12-06: six measures table, capstone, security review, sources)
   - [ ] Author review DE ch6 incl. legal review of the theory page (responsibility table is a working hypothesis); decide the capstone deadline
   - [ ] Lecturer: travel router without client isolation for the Next-Exam pairs; test that autodiscovery works on it
   - [ ] Lecturer: test run of Next-Exam 2.1.3 (Windows, macOS, Linux AppImage), fallback on `.19` + test clients
@@ -104,7 +104,7 @@ The author asked to integrate the BMB rules for standardising school IT and its 
   - 2024 link: https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage1_dok.pdf
   - BMB re-publication, created 2025-11-05: https://www.bmb.gv.at/dam/jcr:64493699-6df1-409d-9761-23c4be4d5382/it_standardisierung_dok.pdf
   - Sections: 1 Allgemein (Schulkennzahl, contacts: Direktion, IT-Manager/innen, IT-Systembetreuer/in, Schulwart; internal/external domain names; MDM device type) · 2 Netzwerk (room plan with cabling, firewall/router config, VLANs with ID/ports/IP/gateway/patch-cable colour, provider data, topology, port table) · 3 Domänendienste (Anmeldedienst, DHCP, DNS, RADIUS, deployment, print server, … AD group policies, scripts; per service: executing server + software) · 4 Hardwaretypen (servers, UPS, NAS, firewall, switches, APs, printers, building systems; per device: IP, credentials **location only, never in plain text**, room, description, model) · 5 Erläuterungen.
-- **Beilage 2 “Vorgaben zum IT-Sicherheitskonzept”**: not read yet. To do: find the URL and read it.
+- **Beilage 2 “Vorgaben zum IT-Sicherheitskonzept”**: read 2026-12-06, https://rundschreiben.bmbwf.gv.at/download/2024_29_beilage2_siko.pdf
 - **Online page:** bmbwf.gv.at/it-standardisierung (cited in the circular; check the current bmb.gv.at URL).
 
 **Who does what (from the circular):**

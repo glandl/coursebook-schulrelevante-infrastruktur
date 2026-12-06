@@ -169,13 +169,21 @@ Auf Geräten der Geräteinitiative ist der **Technische Kinderschutz** ab Werk a
 - **Webfilter:** Schutz vor ungeeigneten Inhalten, standardmäßig auf allen Geräten aktiv, **auch außerhalb des Schulnetzes**,
 - **gesperrte App-Installation:** Schüler können nicht selbst beliebige Apps installieren.
 
-Durchgesetzt wird beides über das **MDM**. **Erziehungsberechtigte** können bestimmte Kinderschutz-Einstellungen **im Bildungsportal** (oder über einen Weg, den die Schule festlegt) **abschalten**. Die Schule wird dann automatisch benachrichtigt und passt organisatorisch an. Bei Windows-Geräten bekommen die Eltern laut Elterninformation die Zugangsdaten eines voreingestellten Administrator-Kontos.
+Durchgesetzt wird beides über das **MDM**: Das Gerät eines Kindes ist Mitglied einer **Kinderschutz-Gruppe** (Intune-Gruppe, beim Chromebook eine OU in der Google Admin-Konsole), an der die Richtlinie hängt. **Erziehungsberechtigte** können den Kinderschutz für ihr Kind **abwählen** (Opt-out). Wie das bei der Schule ankommt, hängt davon ab, was die Schule eingerichtet hat:
+
+| Weg | Wann | Was passiert |
+|---|---|---|
+| **Automatisch über das Bildungsportal** | Die Schule hat den **automatischen Weg** eingerichtet. | Die Eltern wählen im **Bildungsportal** ab. Das Gerät des Kindes kommt **ohne Handgriff der Schule** aus der Kinderschutz-Gruppe. Die Schule prüft nur, ob es geklappt hat. |
+| **Manuell durch die Schule** | Der automatische Weg ist **nicht** eingerichtet. | Die Schule bekommt eine **Mail-Nachricht**, dass die Eltern abwählen wollen. Die IT-Managerin bzw. der IT-Manager nimmt das **betroffene Kind** (bzw. sein Gerät) **aus der Kinderschutz-Gruppe** und trägt die Änderung ins Änderungsprotokoll ein. |
+
+Wie die Schule den automatischen Weg einrichtet, beschreibt das Handbuch des BMB zum Technischen Kinderschutz (siehe [Quellen]({{% relref "sources" %}})). Der [Praxisleitfaden für Chromebooks]({{% relref "sources" %}}) zeigt den manuellen Weg: eine eigene OU für Geräte ohne Kinderschutz. Bei Windows-Geräten bekommen die Eltern laut Elterninformation zusätzlich die Zugangsdaten eines voreingestellten Administrator-Kontos.
 
 Für das IT-Team folgt daraus:
 
-- Der Kinderschutz ist eine **Richtlinie im MDM** mit zwei Zuständen (an / von Eltern abgeschaltet). Die Gerätegruppen müssen das abbilden.
+- Der Kinderschutz ist eine **Richtlinie im MDM** mit zwei Zuständen (an / von Eltern abgewählt). Die Gerätegruppen müssen das abbilden.
+- Ohne automatischen Weg ist jede Opt-out-Mail ein **Auftrag**: Wer liest das Postfach, wer setzt um, bis wann? Das gehört in die Schul-IT-Dokumentation. Wird das falsche Kind aus der Gruppe genommen, ist ein Kind ohne Schutz, das ihn haben sollte.
 - Jede Änderung an dieser Richtlinie betrifft Minderjährige und gehört ins **Änderungsprotokoll** ([Dokumentationsskript]({{% relref "/00-documentation/change-logs" %}})).
-- Eltern brauchen eine **verständliche Information**: was gefiltert wird, was nicht, wie man abschaltet.
+- Eltern brauchen eine **verständliche Information**: was gefiltert wird, was nicht, und welcher der beiden Wege zum Abwählen an dieser Schule gilt.
 
 In der [Demo]({{% relref "demo" %}}) zeigt die Lehrperson den Kinderschutz als Intune-Profil und **auf GPO-Art**: Webfilter als Browser-Richtlinien (Sperrliste, SafeSearch), gesperrte Installation als Windows-Installer- und Browser-Richtlinien. Die GPO-Variante ist eine **Annäherung**: Ein echter Webfilter arbeitet meist über DNS oder einen Filterdienst und gilt für alle Programme, nicht nur für einen Browser.
 

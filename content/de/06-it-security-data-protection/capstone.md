@@ -17,7 +17,7 @@ Alle Teile sind Pflicht. Teile 1–3 habt ihr bereits; sie werden überarbeitet,
 
 | # | Teil | Grundlage | Was neu dazukommt |
 |---|---|---|---|
-| 1 | **Schul-IT-Dokumentation** (`README.md`) | [Hausaufgabe 5]({{% relref "/05-client-mobile-device-management/homework" %}}) | Korrekturen aus dem Feedback; Ergebnisse der [Sicherheitsprüfung]({{% relref "security-review" %}}); Abschnitt *Sicherheitskonzept* (Mehrfaktor-Anmeldung, Firewall und Webfilter, Datensicherung, Meldeweg bei Vorfällen); Links auf alle anderen Teile |
+| 1 | **Schul-IT-Dokumentation** (`README.md`) | [Hausaufgabe 5]({{% relref "/05-client-mobile-device-management/homework" %}}) | Korrekturen aus dem Feedback; Ergebnisse der [Sicherheitsprüfung]({{% relref "security-review" %}}); Abschnitt *Sicherheitskonzept* (sechs Mindestmaßnahmen des BMB, Meldeweg bei Vorfällen); Links auf alle anderen Teile |
 | 2 | **Rollen-Runbook** | [Kapitel 4]({{% relref "/04-server-administration/documentation" %}}) | Korrekturen aus dem Feedback; verlinkt aus Abschnitt 3 *Domänendienste* der Schul-IT-Dokumentation |
 | 3 | **Berechtigungsmatrix und Änderungsprotokoll** | [Kapitel 5]({{% relref "/05-client-mobile-device-management/documentation" %}}) | Korrekturen aus dem Feedback; verlinkt aus Abschnitt 3 *Domänendienste* |
 | 4 | **Verarbeitungsverzeichnis** | [Dokumentationsaufgabe Kapitel 6]({{% relref "documentation" %}}) | mindestens **zwei BMB-Dienste**, davon einer mit **Datenfluss über das Bildungsportal** |
@@ -27,7 +27,7 @@ Alle Teile sind Pflicht. Teile 1–3 habt ihr bereits; sie werden überarbeitet,
 
 Gliederung nach den BMB-„Vorgaben zur IT-Dokumentation“ (1 Allgemein, 2 Netzwerk, 3 Domänendienste, 4 Hardwaretypen), wie in der Hausaufgabe. Neu dazu:
 
-- ein Abschnitt **5 Sicherheitskonzept** mit den drei Mindestpunkten des BMB, jeweils: wie es im Labor ist, wie es an der Schule sein müsste, was fehlt;
+- ein Abschnitt **5 Sicherheitskonzept** mit den sechs Mindestmaßnahmen aus den BMB-„Vorgaben zum IT-Sicherheitskonzept“ (Netzsegmentierung, Mehrfaktor-Anmeldung samt Notfallkonto, Hardware-Firewall mit Webfilter, Datensicherung samt Wiederherstellungsanleitung, IT-Nutzungsordnung, Bewusstseinsbildung; siehe [Theorie]({{% relref "theory" %}}#6-standardisierung-wer-entscheidet-was)), jeweils: wie es im Labor ist, wie es an der Schule sein müsste, was fehlt;
 - der **Meldeweg bei Sicherheitsvorfällen** (wer informiert wen, mit erfundenen Kontaktdaten);
 - ein **Inhaltsverzeichnis** mit Links auf die Teile 2–5.
 

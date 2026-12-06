@@ -16,7 +16,7 @@ Die Rollenpräsentation ist **verpflichtend**, wird aber **nicht benotet**. Sie 
 | 1 | **Die Rolle an einer Schule** in zwei Sätzen, mit einem Beispiel aus dem Schulalltag |
 | 2–4 | **Live oder als Screenshots:** ein Abnahmetest in der Windows-Welt und derselbe Test in der Linux-Welt, vom Testclient aus |
 | 5 | **Eine Kombination** Windows und Linux, die funktioniert hat (oder warum nicht) |
-| 6 | **Vergleich und Empfehlung:** eine Folie oder Tabelle mit Aufwand, Kosten, Abhängigkeit vom Hersteller. Welche Welt würdet ihr der *Mittelschule Musterstadt* empfehlen? |
+| 6 | **Vergleich und Empfehlung:** eine Folie oder Tabelle mit Aufwand, Kosten, Abhängigkeit vom Hersteller. Welche Welt würdet ihr der *Gymnasium Musterstadt* empfehlen? |
 
 ## Hinweise
 
