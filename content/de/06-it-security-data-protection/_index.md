@@ -10,7 +10,7 @@ Die letzte Einheit baut auf allem auf, was ihr gebaut habt: die Server aus Kapit
 
 1. **Dürfen wir das?** Der rechtliche Rahmen der BMB-Dienste: DSGVO, Schulunterrichts-Digitalisierungs-Gesetz, IKT-Schulverordnung, Rundschreiben 12/2023, Technischer Kinderschutz, Verarbeitungsverzeichnis.
 2. **Können wir damit prüfen?** Die **Digitale Prüfungsumgebung (DPU)** mit **Next-Exam**, ausprobiert in Paaren.
-3. **Ist es sicher?** Eine Sicherheitsprüfung der eigenen Server aus Kapitel 4, und Berechtigungen auf einem Ordner.
+3. **Ist es sicher, und ist es dokumentiert?** Eine Sicherheitsprüfung der eigenen Server aus Kapitel 4, und die Vorgaben des BMB und der Bildungsdirektion zur Standardisierung und Dokumentation der Schul-IT.
 
 Am Ende steht die [Capstone-Fallstudie]({{% relref "capstone" %}}), die eure Arbeit aus dem ganzen Kurs zusammenführt.
 
@@ -22,11 +22,11 @@ Next-Exam (Lehrer- **und** Schüler-App) muss **vor** der Einheit zu Hause insta
 
 | Uhrzeit | Dauer | Inhalt |
 |---|---|---|
-| 08:45–09:00 | 15 min | Rückblick, Besprechung der Hausaufgabe 5, Anforderungen der [Capstone-Fallstudie]({{% relref "capstone" %}}) |
-| 09:00–09:40 | 40 min | [Theorie]({{% relref "theory" %}}): rechtlicher Rahmen der BMB-Dienste, Verarbeitungsverzeichnis |
+| 08:45–09:00 | 15 min | Rückblick, Besprechung der Hausaufgabe 5 (Schul-IT-Dokumentation), Anforderungen der [Capstone-Fallstudie]({{% relref "capstone" %}}) |
+| 09:00–09:40 | 40 min | [Theorie]({{% relref "theory" %}}): rechtlicher Rahmen der BMB-Dienste, Verarbeitungsverzeichnis, IT-Standardisierung und Sicherheitskonzept |
 | 09:40–09:55 | 15 min | Pause |
 | 09:55–10:45 | 50 min | [Lab: Next-Exam in Paaren]({{% relref "lab" %}}) |
-| 10:45–11:30 | 45 min | [Sicherheitsprüfung und Berechtigungen]({{% relref "security-review" %}}) auf den eigenen Servern im Proxmox-Labor |
+| 10:45–11:30 | 45 min | [Sicherheitsprüfung]({{% relref "security-review" %}}) auf den eigenen Servern im Proxmox-Labor |
 | 11:30–11:45 | 15 min | Pause |
 | 11:45–12:30 | 45 min | Arbeit an der Capstone-Fallstudie mit Beratung |
 | 12:30–13:00 | 30 min | Abschluss des Kurses und Feedback |

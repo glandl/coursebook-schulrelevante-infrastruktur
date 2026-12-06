@@ -90,4 +90,6 @@ flowchart LR
 
 ## Einsatz in der Lehrveranstaltung
 
-Hauptsächlich eingesetzt in: [Einheit 3]({{% relref "/03-networking-2" %}})
+Hauptsächlich eingesetzt in: [Einheit 3]({{% relref "/03-networking-2" %}}) (VLAN-Matrizen, Selbststudium) und [Einheit 5]({{% relref "/05-client-mobile-device-management/documentation" %}}) (Berechtigungsmatrix für Ordner, Freigaben und Drucker).
+
+In der Schul-IT-Dokumentation nach BMB-Vorgaben: VLANs in Abschnitt **2 Netzwerk**, das Berechtigungskonzept in Abschnitt **3 Domänendienste**.

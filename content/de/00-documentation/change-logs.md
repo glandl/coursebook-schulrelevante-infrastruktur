@@ -112,4 +112,6 @@ Ein Protokoll mit zwei Einträgen, wie es nach einigen Wochen aussehen könnte:
 
 ## Einsatz in der Lehrveranstaltung
 
-Hauptsächlich eingesetzt in: [Einheit 5]({{% relref "/05-client-mobile-device-management" %}})
+Hauptsächlich eingesetzt in: [Einheit 5]({{% relref "/05-client-mobile-device-management" %}}) (Änderungen an Berechtigungen und Gruppenrichtlinien).
+
+In der Schul-IT-Dokumentation nach BMB-Vorgaben: hält Abschnitt **3 Domänendienste** (AD-Gruppenrichtlinien, Skripte) aktuell und belegt die periodische Prüfung.

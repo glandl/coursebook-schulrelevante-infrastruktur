@@ -5,42 +5,46 @@ weight = 70
 
 {{% callout style="warning" title="Hausaufgabe (benotet)" %}}
 Abgabe per Pull Request im privaten Portfolio-Repository bis **13.12.2026**.
-Umfang: ca. 2 Stunden, maximal 3 Stunden. Die Hausaufgabe wird in Einheit 6 besprochen.
+Umfang: ca. 2 Stunden, maximal 3 Stunden. Die Hausaufgabe wird zu Beginn von Einheit 6 besprochen und in der [Capstone-Fallstudie]({{% relref "/06-it-security-data-protection/capstone" %}}) überarbeitet.
 {{% /callout %}}
 
 ## Szenario
 
-Die *Mittelschule Musterstadt* (12 Klassen, 280 Schüler) nimmt an der Geräteinitiative „Digitales Lernen“ teil. Im Herbst bekommen die **drei 1. Klassen (5. Schulstufe, 68 Kinder)** ihre Geräte: **Windows-Laptops**, verwaltet mit **Intune**. Der Technische Kinderschutz ist ab Werk aktiv. Die IT betreut ein Lehrenden-Team mit zwei Personen.
+Das *Gymnasium Musterstadt* (AHS, 800 Schüler, 70 Lehrende, bekannt aus Einheit 2) ist eine **Bundesschule**. Die Bildungsdirektion hat die Schule aufgefordert, ihre IT-Dokumentation nach den **„Vorgaben zur IT-Dokumentation“ des BMB** vorzulegen (Rundschreiben 29/2024, siehe [Quellen]({{% relref "sources" %}})). Bisher gibt es nur verstreute Notizen.
 
-Die Schulleitung fragt:
-
-- *Was genau ist auf den Geräten eingeschränkt?*
-- *Was antworten wir Eltern, die fragen, was gefiltert wird und wie man das abschaltet?*
-- *Wie stellen wir sicher, dass wir später wissen, wer wann was geändert hat?*
+Ihr tut so, als wäre das **Proxmox-Labor** aus den Kapiteln 4 und 5 das Servernetz dieser Schule: Labor-VLAN 50, `10.50.13.0/24`, die Domänen `win.schule.lan` und `linux.schule.lan`, die Server der acht Rollenteams, die Testclients und die Berechtigungen aus dem Lab.
 
 ## Aufgabe
 
-### Teil A: Konzept → Einstellungen (ca. 60 min)
+Schreibe einen **ersten Entwurf der Schul-IT-Dokumentation** mit den vier Abschnitten der BMB-Vorgaben. Werte, die es im Labor nicht gibt (Schulkennzahl, Kontakte, Provider, Räume), **erfindest** du und kennzeichnest sie mit *(erfunden)*. Werte, die du nicht kennst, kennzeichnest du mit *(offen)*.
 
-Lies die Elterninformation von BMB und OeAD zum Kinderschutz auf Windows-Geräten (Link in den [Quellen]({{% relref "sources" %}})). Übersetze jede Maßnahme daraus in **konkrete Einstellungen**:
+### 1 Allgemein
 
-| Maßnahme laut Konzept | Einstellung in Intune (Einstellungskatalog: Kategorie, Name, Wert) | Entsprechung als GPO (falls vorhanden) | Gilt außerhalb der Schule? | Was die Einstellung **nicht** abdeckt |
-|---|---|---|---|---|
+Schulkennzahl, Schultyp, Schulbezeichnung, Schulwebsite, Kontakte (Direktion, IT-Manager/in, IT-Systembetreuer/in, Schulwart: nur Funktion und erfundene Daten), Domänennamen intern und extern, MDM-Gerätetyp (z. B. Intune für die Geräte der Geräteinitiative, laut Demo).
 
-Mindestens **fünf** Zeilen, davon mindestens eine zum **Webfilter** und eine zur **App-Installation**. Wo du eine Einstellung nicht sicher bestimmen kannst, schreibe das dazu (mit Quelle, die du geprüft hast). Ergänze **eine** Zeile, die beschreibt, wie die Gerätegruppen aussehen müssen, damit Eltern den Kinderschutz für ein einzelnes Kind abschalten können.
+### 2 Netzwerk
 
-### Teil B: Änderungsprotokoll (ca. 30 min)
+- **Topologie** als Mermaid-Diagramm: Internet, Labor-Router, Proxmox-Host, Labor-VLAN, Server, Testclients.
+- **VLAN-Tabelle:** ID, Bezeichnung, Netz, Maske, Gateway (im Labor ein VLAN; ergänze, welche VLANs eine echte Schule bräuchte, mit Verweis auf [Kapitel 3]({{% relref "/03-networking-2" %}})).
+- **Firewall/Router:** was du über den Labor-Router weißt (Gateway, DNS-Weiterleitung, kein DHCP); der Rest *(offen)*.
+- **Providerdaten:** *(erfunden)*, Zugangsdaten nur als **Aufbewahrungsort**.
+- Raumplan und Portbelegung: im Labor virtuell; beschreibe in zwei Sätzen, was an einer echten Schule hier stehen müsste.
 
-Schreibe den Eintrag `KS-01` für die **Einführung** der Kinderschutz-Richtlinie an der Mittelschule Musterstadt nach der [Vorlage]({{% relref "/00-documentation/change-logs" %}}): Pilotgruppe, Rollout-Termin, Risiko, Test, Rollback. Dazu einen zweiten Eintrag `KS-02` für einen realistischen Fall danach (z. B. eine Lern-App aus der Eduthek wird vom Webfilter blockiert und freigegeben).
+### 3 Domänendienste
 
-### Teil C: Elternbrief (ca. 30 min)
+- **Diensttabelle** wie im BMB-Beispiel: Dienst (Anmeldedienst, DHCP, DNS, Datenserver, Druckerserver, Web, Client-Verteilung, Fernzugriff), **ausführender Server**, **eingesetzte Software**, für **beide** Welten. Grundlage: die Teamtabelle in [Kapitel 4]({{% relref "/04-server-administration" %}}).
+- **Kontobereitstellung:** Woher kommen die Konten (Skript aus dem Lab), was würde sich mit ID Push ändern, wie kämen sie in einen Microsoft-Mandanten? Nutze deine Beobachtungstabelle aus der [Demo]({{% relref "demo" %}}).
+- **Berechtigungskonzept:** die Berechtigungsmatrix aus deiner [Dokumentationsaufgabe]({{% relref "documentation" %}}), erweitert um eine Zeile je Klasse und eine Zeile für eine Gruppe, die es an einer echten Schule zusätzlich bräuchte (z. B. Administration, Bibliothek).
+- **Gruppenrichtlinien:** Name, Verknüpfung (OU), Zweck, je GPO ein Satz.
+- Für deine **eigene Rolle** aus Kapitel 4: ein Verweis auf euer Rollen-Runbook.
 
-Entwirf einen **Brief an die Eltern** der 1. Klassen (höchstens eine A4-Seite, einfache Sprache, keine Fachbegriffe ohne Erklärung):
+### 4 Hardware
 
-- was der Kinderschutz filtert und sperrt, und was **nicht** (kein Filter ist vollständig),
-- wie Eltern ihn **im Bildungsportal** abschalten können, und was dann passiert (die Schule wird informiert),
-- wen sie bei Fragen erreichen,
-- ein Satz zum Datenschutz: welche Daten das Gerätemanagement über das Gerät sieht.
+Tabelle nach dem BMB-Beispiel für mindestens **sechs** Systeme (Proxmox-Host, Labor-Router, drei Server, ein Testclient): Name, IP-Adresse/Maske, **Zugangsdaten nur als Aufbewahrungsort** (z. B. „Kennwortsafe der IT, Eintrag `srv-dc`“), Raum *(erfunden)*, Beschreibung, Hersteller und Modell (bei VMs: „virtuell, Proxmox“).
+
+### Kurze Reflexion (ca. 150 Wörter)
+
+Welche Angaben konntest du aus dem Labor **nicht** ableiten, und wer an einer echten Schule hätte sie? Was nützt diese Dokumentation der Bildungsdirektion bei einem Sicherheitsvorfall, und was nützt sie der Schule selbst?
 
 ## Abgabe im Portfolio
 
@@ -48,10 +52,9 @@ Ordner: `05-client-mobile-device-management/` im Portfolio-Repository.
 
 ```text
 05-client-mobile-device-management/
-├── changelog.md            # Dokumentationsaufgabe (Lab)
-├── homework.md             # Teil A: Konzept → Einstellungen
-├── changelog-ms-musterstadt.md   # Teil B
-├── elternbrief.md          # Teil C
+├── berechtigungen.md      # Dokumentationsaufgabe
+├── changelog.md           # Dokumentationsaufgabe
+├── it-dokumentation.md    # Hausaufgabe: Abschnitte 1–4 und Reflexion
 └── assets/
 ```
 
@@ -59,11 +62,11 @@ Branch `hausaufgabe-05`, Pull Request auf `main`. Das Feedback erhältst du als 
 
 | Kriterium | Worauf geachtet wird |
 |---|---|
-| Technische Korrektheit | Einstellungen existieren so in Intune bzw. als GPO, Werte passen zur Maßnahme, Grenzen ehrlich benannt |
-| Vollständigkeit | Teile A–C vorhanden, mindestens fünf Zeilen, beide Einträge mit Rollback |
-| Dokumentationsqualität | Vorlage des Änderungsprotokolls eingehalten, Quellen angegeben, Elternbrief verständlich |
-| Reflexion im Schulkontext | Rolle der Eltern, Information der Schule, Datenschutz und Grenzen des Filters berücksichtigt |
+| Technische Korrektheit | Werte stimmen mit dem Labor überein (Adressen, Domänen, Server, Software), Berechtigungskonzept passt zu den Tests |
+| Vollständigkeit | alle vier Abschnitte der BMB-Vorgaben, Diensttabelle für beide Welten, mindestens sechs Systeme, erfundene und offene Werte gekennzeichnet |
+| Dokumentationsqualität | Gliederung nach BMB-Vorgaben, Tabellen und Diagramm sauber, Verweise auf Runbook und Änderungsprotokoll |
+| Reflexion im Schulkontext | **keine Kennwörter im Klartext**, keine echten Personendaten, Nutzen für Schule und Bildungsdirektion begründet |
 
 {{% callout style="info" title="Hinweis zur Zusammenarbeit" %}}
-Austausch über Probleme ist erwünscht. Abgegeben wird **individuell**. Verwendest du KI-Werkzeuge, kennzeichne das und prüfe jede Einstellung selbst in der Dokumentation von Microsoft. Erkläre in der Besprechung jede Zeile deiner Tabelle.
+Werte aus dem Labor dürft ihr im Team abgleichen. Geschrieben wird **individuell**. Verwendest du KI-Werkzeuge, kennzeichne das und prüfe jeden Wert gegen das Labor.
 {{% /callout %}}

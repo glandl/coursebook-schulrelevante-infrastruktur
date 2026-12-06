@@ -13,7 +13,7 @@ Dieser Eintrag ist der erste Teil des Verarbeitungsverzeichnisses in der [Capsto
 
 ## Aufgabe in dieser Einheit
 
-Schreibe den Eintrag **„Digitale Prüfungsumgebung (Next-Exam)“** im Verarbeitungsverzeichnis der *Mittelschule Musterstadt*, gestützt auf das, was du im [Lab]({{% relref "lab" %}}) selbst gesehen hast.
+Schreibe den Eintrag **„Digitale Prüfungsumgebung (Next-Exam)“** im Verarbeitungsverzeichnis des *Gymnasiums Musterstadt*, gestützt auf das, was du im [Lab]({{% relref "lab" %}}) selbst gesehen hast.
 
 **Ablage:** `06-it-security-data-protection/verarbeitungsverzeichnis.md`, Abschnitt `VT-001`.
 

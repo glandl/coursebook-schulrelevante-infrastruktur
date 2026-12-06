@@ -72,7 +72,7 @@ Vorher wissen:
 
 - [ ] **Next-Exam 2.1.3 installiert, beide Apps:** *Next-Exam Teacher* **und** *Next-Exam Student* ([next-exam.at](https://next-exam.at), [Releases auf GitHub](https://github.com/Bildungsportal/next-exam/releases)), auf deinem Laptop. Beide einmal starten; Windows: Firewall für **private Netzwerke** erlauben; macOS: Bildschirmaufnahme und Bedienungshilfen zulassen. Siehe [Lab]({{% relref "/06-it-security-data-protection/lab" %}}).
 - [ ] **Laptop geladen**, Ladegerät dabei (Prüfungsmodus im Vollbild braucht Akku).
-- [ ] **Hausaufgabe 5** abgegeben (13.12.2026), sie wird in der Einheit besprochen.
+- [ ] **Hausaufgabe 5** (Schul-IT-Dokumentation) abgegeben (13.12.2026), sie wird in der Einheit besprochen und in der Capstone-Fallstudie überarbeitet.
 - [ ] **Technik vorab lesen:** [Verarbeitungsverzeichnis (DSGVO) und ADRs]({{% relref "/00-documentation/processing-register-adr" %}}).
 - [ ] **Portfolio:** Branch `capstone` angelegt.
 

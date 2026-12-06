@@ -28,6 +28,22 @@ Schul-IT wird selten von einer Person allein und selten dauerhaft von derselben 
 | 5 | [Änderungsprotokolle für Geräterichtlinien]({{% relref "change-logs" %}}) | Was wurde wann, warum und von wem geändert? | 5 |
 | 6 | [Verarbeitungsverzeichnis und ADRs]({{% relref "processing-register-adr" %}}) | Welche Daten verarbeiten wir, und warum haben wir uns so entschieden? | 6 |
 
+## Was Bund und Bildungsdirektion verlangen
+
+Für **Bundesschulen** gibt das BMB mit dem Rundschreiben 29/2024 und der Beilage **„Vorgaben zur IT-Dokumentation (Version 1.0)“** vor, wie die **Schul-IT-Dokumentation** gegliedert ist. Die **Bildungsdirektion** (Referat für IT-Systembetreuung) gibt Vorlagen vor und kann die Dokumentation verlangen, etwa bei einem Sicherheitsvorfall. Für Pflichtschulen ist dieselbe Gliederung gute Praxis. Details: [Kapitel 6, Theorie]({{% relref "/06-it-security-data-protection/theory" %}}#6-standardisierung-wer-entscheidet-was).
+
+Die Techniken dieses Skripts liefern die Bausteine dafür:
+
+| Abschnitt der BMB-Vorgaben | Inhalt laut Vorgabe | Technik in diesem Skript |
+|---|---|---|
+| 1 Allgemein | Schulkennzahl, Kontakte, Domänennamen, MDM-Gerätetyp | [Markdown]({{% relref "markdown-git" %}}) (Kopf, Tabellen) |
+| 2 Netzwerk | Raumplan mit Verkabelung, Firewall/Router, VLANs, Provider, Topologie, Portbelegung | [Netzwerkdiagramme und IP-Pläne]({{% relref "network-diagrams-ip-plans" %}}), [VLAN-Matrizen]({{% relref "vlan-permission-matrices" %}}) |
+| 3 Domänendienste | je Dienst ausführender Server und Software, Konfiguration, AD-Gruppenrichtlinien, Skripte | [Runbooks]({{% relref "runbooks" %}}), [Berechtigungsmatrizen]({{% relref "vlan-permission-matrices" %}}), [Änderungsprotokolle]({{% relref "change-logs" %}}) |
+| 4 Hardwaretypen | je Gerät IP, Raum, Modell, **Aufbewahrungsort** der Zugangsdaten | Adresstabelle aus [IP-Plänen]({{% relref "network-diagrams-ip-plans" %}}) |
+| (Sicherheitskonzept, zweite Beilage) | Mehrfaktor-Anmeldung, Firewall und Webfilter, Datensicherung | [Verarbeitungsverzeichnis und ADRs]({{% relref "processing-register-adr" %}}) (TOM, Begründungen) |
+
+Im Kurs entsteht ein Entwurf dieser Dokumentation in der [Hausaufgabe 5]({{% relref "/05-client-mobile-device-management/homework" %}}) und die überarbeitete Fassung in der [Capstone-Fallstudie]({{% relref "/06-it-security-data-protection/capstone" %}}). Die Regel „keine Geheimnisse im Klartext“ unten steht so auch in den BMB-Vorgaben.
+
 ## Aufbau jeder Seite
 
 Jede Technik ist gleich gegliedert: **Ziel**, **Grundlagen**, **Vorgehen Schritt für Schritt**, **Vorlage**, **Beispiel**, **Häufige Fehler**, **Einsatz in der Lehrveranstaltung**. Die Vorlagen kannst du in dein Portfolio kopieren.

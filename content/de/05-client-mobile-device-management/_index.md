@@ -6,14 +6,12 @@ weight = 5
 
 **Einheit:** 07.12.2026 · **Dokumentationstechnik:** [Änderungsprotokolle für Geräterichtlinien]({{% relref "/00-documentation/change-logs" %}}) · **Abgabe Dokumentationsaufgabe und Hausaufgabe:** 13.12.2026
 
-In Kapitel 4 habt ihr ein Active Directory und eine Samba-Domäne gebaut und die Testclients aufgenommen. An einer österreichischen Schule kommen die Konten darin aber meist **nicht** von Hand hinein: Sie entstehen zentral beim Bund und werden über das **Bildungsportal** und **ID Push** in das lokale Verzeichnis der Schule geschrieben. Und die Geräte, die diese Konten benutzen, sind oft **Geräte der Geräteinitiative „Digitales Lernen“**, die die Schule mit einem **Mobile Device Management (MDM)** verwalten muss, inklusive **Technischem Kinderschutz**.
+In Kapitel 4 habt ihr Domänen, Freigaben und Drucker gebaut. Jetzt geht es um zwei Fragen, die jedes Lehrenden-Team an einer Schule beantworten muss:
 
-Dieses Kapitel betrachtet beides aus der Sicht des **IT-Teams einer Schule**: Wie sind die BMB-Dienste verdrahtet, wer betreibt was, und was bleibt für die Schule zu tun?
+1. **Wer darf was?** Lehrende ändern den Klassenordner, Schüler lesen ihn, Abgaben sehen nur die Lehrenden, die Verwaltung bleibt unter sich, und den Drucker im Lehrerzimmer benutzen nur Lehrende. Das ist ein **Berechtigungskonzept**, und ihr setzt es im Labor auf Ordnern, Freigaben und Druckern um.
+2. **Woher kommen die Konten, und wie kommen sie auf die Geräte?** Konten kommen per Skript aus der Schulverwaltung oder, wenn die Schule es nutzt, über **ID Push** aus dem **Bildungsportal**. Sie kommen außerdem in einen **Microsoft-365- oder Google-Mandanten**. Die Geräte der Geräteinitiative werden mit einem **MDM** verwaltet, inklusive **Technischem Kinderschutz**.
 
-1. **Identität:** Datenverbund Schulen → Bildungsportal → ID Push → lokales Verzeichnis → Microsoft 365 und eduvidual.
-2. **Geräte:** Gruppenrichtlinien (GPO) auf den Testclients aus Kapitel 4, dann dieselben Einstellungen in **Intune** (live) und als Vergleich in der Linux-Welt.
-
-Ihr arbeitet wieder im **Proxmox-Labor** aus Kapitel 4 (Browser genügt). Die Domänen `win.schule.lan` und `linux.schule.lan` müssen laufen.
+Frage 1 ist **Lab**: Ihr arbeitet im **Proxmox-Labor** aus Kapitel 4 (Browser genügt). Frage 2 ist zum Teil Theorie und zum Teil **Demo**: ID Push, Cloud-Mandanten und Intune kann man im Kurs nicht selbst betreiben, die Lehrperson zeigt sie vor.
 
 {{% callout style="info" title="Die Lehrenden-Sicht" %}}
 Wie sich Lehrende und Schüler im Bildungsportal anmelden und was sie dort finden, steht beim BMB unter [bildung.gv.at](https://www.bildung.gv.at). Hier geht es um das, was **dahinter** passiert.
@@ -23,22 +21,23 @@ Wie sich Lehrende und Schüler im Bildungsportal anmelden und was sie dort finde
 
 | Uhrzeit | Dauer | Inhalt |
 |---|---|---|
-| 08:45–09:00 | 15 min | Brücke: „Euer AD vom 23.11. ist das Verzeichnis, in das ID Push schreibt.“ Startcheck der Domänencontroller |
-| 09:00–09:40 | 40 min | [Theorie]({{% relref "theory" %}}): die Identitätskette, Rundschreiben 12/2023 |
-| 09:40–09:55 | 15 min | Pause |
-| 09:55–10:55 | 60 min | [Lab Teil 1 und 2]({{% relref "lab" %}}): simulierter ID Push (CSV-Import), Gruppenrichtlinien inkl. Technischem Kinderschutz auf GPO-Art |
-| 10:55–11:10 | 15 min | Pause |
-| 11:10–11:55 | 45 min | Theorie Geräteinitiative und MDM-Pflicht, [Lab Teil 3]({{% relref "lab" %}}#teil-3-intune-live): Intune-Testmandant live (Kinderschutz-Richtlinie als Beispiel) |
-| 11:55–12:20 | 25 min | [Linux-Gegenstück]({{% relref "linux" %}}): Vergleich und Leseliste |
-| 12:20–12:45 | 25 min | Abschluss, [Dokumentationsaufgabe]({{% relref "documentation" %}}) und [Hausaufgabe]({{% relref "homework" %}}) |
-| 12:45–13:00 | 15 min | Puffer (Rückstand im Lab, Fragen) |
+| 08:45–09:00 | 15 min | Brücke zu Kapitel 4, Startcheck der Domänencontroller |
+| 09:00–09:35 | 35 min | [Theorie]({{% relref "theory" %}}): Identitätskette, ID Push als Option, Konten in Cloud-Mandanten, Berechtigungskonzept |
+| 09:35–09:50 | 15 min | Pause |
+| 09:50–10:05 | 15 min | [Lab Teil 1]({{% relref "lab" %}}#teil-1-konten-und-gruppen-per-skript): Team 3 legt Konten und Gruppen per Skript an, alle Teams planen ihre Berechtigungsmatrix |
+| 10:05–11:05 | 60 min | [Lab Teil 2]({{% relref "lab" %}}#teil-2-berechtigungen-auf-ordnern-freigaben-und-druckern): Berechtigungen auf Ordnern, Freigaben und Druckern |
+| 11:05–11:20 | 15 min | [Lab Teil 3]({{% relref "lab" %}}#teil-3-gruppenrichtlinie-verbindet-laufwerk-und-drucker): Gruppenrichtlinie verbindet Laufwerk und Drucker, Test am Testclient |
+| 11:20–11:35 | 15 min | Pause |
+| 11:35–12:20 | 45 min | [Demo]({{% relref "demo" %}}): ID Push, Konten in den Microsoft-Mandanten, Intune und Technischer Kinderschutz |
+| 12:20–12:35 | 15 min | [Vergleich Linux-Welt und Google]({{% relref "linux" %}}) |
+| 12:35–13:00 | 25 min | Abschluss, [Dokumentationsaufgabe]({{% relref "documentation" %}}) und [Hausaufgabe]({{% relref "homework" %}}) |
 
 Summe: 255 min inklusive zwei Pausen.
 
 ## Was abgegeben wird
 
-- **Dokumentationsaufgabe** (Pflicht, Portfolio): Änderungsprotokoll der Gruppenrichtlinie eures Teams, Abgabe **13.12.2026**. Siehe [Dokumentationsaufgabe]({{% relref "documentation" %}}).
-- **Hausaufgabe** (benotet): Technischer Kinderschutz für eine 5. Schulstufe, Abgabe **13.12.2026**. Siehe [Hausaufgabe]({{% relref "homework" %}}).
+- **Dokumentationsaufgabe** (Pflicht, Portfolio): Berechtigungsmatrix und Änderungsprotokoll eurer Berechtigungen, Abgabe **13.12.2026**. Siehe [Dokumentationsaufgabe]({{% relref "documentation" %}}).
+- **Hausaufgabe** (benotet): Entwurf der **Schul-IT-Dokumentation** nach den Vorgaben des BMB, Abgabe **13.12.2026**. Siehe [Hausaufgabe]({{% relref "homework" %}}).
 
 Beides fließt in die [Capstone-Fallstudie]({{% relref "/06-it-security-data-protection/capstone" %}}) in Einheit 6 ein.
 

@@ -119,3 +119,5 @@ Dazu gehört die Netzübersicht aus der Vorlage. Das Diagramm zeigt die Struktur
 ## Einsatz in der Lehrveranstaltung
 
 Hauptsächlich eingesetzt in: [Einheit 2]({{% relref "/02-networking-1" %}})
+
+In der Schul-IT-Dokumentation nach BMB-Vorgaben: Abschnitt **2 Netzwerk** (Topologie, VLANs) und **4 Hardwaretypen** (Adresstabelle), siehe [Hausaufgabe 5]({{% relref "/05-client-mobile-device-management/homework" %}}).

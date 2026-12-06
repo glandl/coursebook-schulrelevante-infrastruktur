@@ -125,6 +125,10 @@ Structure changes: ch5 `exercise.md` → `linux.md` (Linux counterpart); ch6 `ex
 
 Lab design choices not spelled out in the decision: the simulated ID Push import is run once by team 3 on both DCs (one job, like the real client); each other team sets one Kinderschutz setting as a GPO on its own domain-joined server in its own OU; teams 3 and 7 combine all settings into `KS-Geraete-5-Schulstufe` on the Windows test client (team 7's `.16` stays out of the domain). The ch5 documentation task is the change log of the team's GPO; the ch6 documentation task is the Next-Exam entry of the processing register (first part of the capstone register, no ADR).
 
+## Rework of chapters 05 and 06 (2026-12-06, later the same day)
+
+After an author review session (see `01-decisions.md`, "Rights lab, demos and IT documentation"): ID Push is optional and, like Intune and cloud tenants, only a lecturer demo (`05/demo.md`, new). The ch5 lab is now a permissions lab on each team's own Windows server (accounts by script from `konten.csv`, NTFS with `icacls`, drop folder, SMB shares with access-based enumeration, virtual printers on `NUL:`, tests with `runas`, GPO preferences map drive and printer per team letter); `linux.md` compares permissions (POSIX ACL, Samba, CUPS) and Google. Ch5 documentation task = permission matrix + change log; homework = first draft of the Schul-IT-Dokumentation (BMB outline) for the Gymnasium Musterstadt with the lab as its server network. Ch6: security review without ACL part (+ MFA, backup, documentation), theory section 6 on Rundschreiben 29/2024, capstone README = Schul-IT-Dokumentation, new ADR on account provisioning. `00-documentation/_index.md` maps the BMB outline to the techniques. CONTEXT.md got the new terms. EN: stubs only (`demo.md` added). Still untested: all lab commands (icacls rights strings for the drop folder, `NUL:` printer port, `runas` on member servers, GPP item-level targeting), Samba/CUPS commands, the demo flow.
+
 ## Known issues
 
 - None known for the Hugo build (`hugo --minify` runs without errors or warnings, 2026-10-18). Mermaid rendering in the browser has not been checked visually.

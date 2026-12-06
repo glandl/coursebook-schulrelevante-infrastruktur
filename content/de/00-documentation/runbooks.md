@@ -137,4 +137,6 @@ Kurzes Routine-Runbook (Befehle *ungeprüft*, Pfade abhängig von der Installati
 
 Hauptsächlich eingesetzt in: [Einheit 4]({{% relref "/04-server-administration" %}})
 
+In der Schul-IT-Dokumentation nach BMB-Vorgaben: die „möglichst detaillierte Beschreibung der Konfiguration“ je Dienst in Abschnitt **3 Domänendienste**.
+
 Schon in Einheit 1 hilft das Prinzip: Das [Praxis-Lab]({{% relref "/01-virtualization-containerization/lab" %}}) ist selbst ein kleines Runbook.

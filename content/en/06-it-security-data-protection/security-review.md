@@ -1,5 +1,5 @@
 +++
-title = "Security review and permissions"
+title = "Security review"
 weight = 40
 +++
 

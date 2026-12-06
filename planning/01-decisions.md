@@ -150,3 +150,25 @@ Replaces the chapter 5 and 6 parts of "Structural rework (agreed 2026-10-26)" (N
 - **Capstone (updated):** VLAN plan dropped. Required: role runbook, device-policy change log (ch5), processing register covering **at least two BMB services** incl. the data flow through the Bildungsportal, and **one ADR: "Which local directory does ID Push write to at our school: AD DS or Samba AD/OpenLDAP?"**
 - **Order of work:** this section → `02-tasks.md` → DE ch5 → DE ch6 + capstone → EN mirror after author review.
 - **Page structure (proposed 2026-12-06 while drafting, author to confirm):** ch5 and ch6 have no “free exercise” page (exception to the chapter pattern). Ch5 `exercise.md` becomes `linux.md` (Linux counterpart), ch6 `exercise.md` becomes `security-review.md` (security review + ACL). The ch6 documentation task is the Next-Exam entry of the processing register (first part of the capstone register, no ADR).
+
+## Rights lab, demos and IT documentation (agreed 2026-12-06)
+
+Replaces the ch5 lab, homework and documentation task and the ch6 ACL section and capstone details of "BMB services (agreed 2026-11-30)" where they conflict. Terms in `CONTEXT.md` (Rights and documentation block, Kontobereitstellung).
+
+- **ID Push is optional for schools.** Schools without it maintain accounts themselves. ID Push and Intune cannot be run by students: both are lecturer **demos** only.
+- **Ch5 lab = permission concept on the lab system**, independent of ID Push:
+  - Team 3 creates accounts and groups by script (CSV from a school-administration export) on both DCs. ID Push is the optional alternative shown in the demo.
+  - Every team on **its own Windows server**: share `Klassen` with `1A` (teachers change, 1A reads) and a drop folder `1A\Abgabe` (students drop, cannot read others), share `Verwaltung` (no student access), printers `Lehrerzimmer` (teachers only) and `EDV-Raum` (everyone prints, teachers manage documents), as virtual printers. Linux world optional (Samba, POSIX ACL, CUPS).
+  - Tests from the own server with different accounts (`net use`, `runas`, `Get-Acl`, `Get-SmbShareAccess`, effective access), then one end-to-end test per team on the Windows test client.
+  - A GPO maps drive and printer to the group (15 min).
+- **Ch5 demo block (lecturer):** ID Push live in the Bildungsportal (no real names), Entra Cloud Sync from `.12` into the Intune trial tenant, Intune configuration profile with the Kinderschutz settings, Kinderschutz as GPO. No Google demo; Google is theory plus the Chromebook guide.
+- **Ch5 theory adds Kontobereitstellung into cloud tenants** (by hand/CSV, School Data Sync, Entra Connect/Cloud Sync, Google Cloud Directory Sync), separate from Anmeldung über das Bildungsportal, and the permission concept (share vs NTFS, inheritance, printer permissions).
+- **Ch5 timetable (255 min):** bridge 15 · theory 35 · break 15 · accounts by script + plan matrix 15 · permissions lab 60 · GPO maps drive/printer + end-to-end test 15 · break 15 · demo block 45 · comparison Linux world and Google 15 · wrap-up 25.
+- **Ch5 `linux.md`** compares permissions in the Linux world; GPO alternatives become a short section.
+- **Ch5 documentation task** (due 13.12.): permission matrix plus one change-log entry per permission change.
+- **Ch5 homework** (graded, ~2 h, due 13.12., discussed 14.12.): first draft of the **Schul-IT-Dokumentation** following the BMB "Vorgaben zur IT-Dokumentation" for the **Gymnasium Musterstadt**, using the lab as its server network (lab values unchanged, invented general data marked as such); permission matrix under domain services; credentials only as storage location. The Kinderschutz homework is dropped.
+- **BMB IT standardisation:** Rundschreiben 29/2024 binds Bundesschulen; the book states this and calls it good practice for Pflichtschulen (check the Bildungsdirektion/Land). The capstone school is therefore the Gymnasium Musterstadt (AHS).
+- **Ch6:** the security review loses the ACL section and gets the full 45 min, with MFA, backup and documentation from the BMB security concept. Theory adds Rundschreiben 29/2024 (roles of Bildungsdirektion / school / Schulerhalter, security concept, incident procedure).
+- **Capstone:** `README.md` = revised Schul-IT-Dokumentation following the BMB outline, linking the role runbook, the change log (incl. permission changes) and the processing register (≥ 2 BMB services, one data flow through the Bildungsportal). **ADR-001: "How do accounts get into our directory: ID Push or our own script from the school-administration export?"**
+- **`00-documentation`:** a section "Was Bund und Bildungsdirektion verlangen" maps the BMB outline to the course techniques.
+- **Order of work:** this section → `02-tasks.md` → DE ch5 → DE ch6 + capstone → `00-documentation` → EN after author review.

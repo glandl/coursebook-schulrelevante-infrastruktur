@@ -51,7 +51,7 @@ The government register layer behind the Bildungsportal that holds who is a pupi
 _Avoid_: Sokrates (when meaning the register), database
 
 **ID Push**:
-The Bildungsportal feature that writes the central identities into a school's own local directory, so users log in at school with their Bildungsportal credentials.
+An optional Bildungsportal feature a school may switch on that writes the central identities into its own local directory, so users log in at school with their Bildungsportal credentials. Schools without it maintain their accounts themselves.
 _Avoid_: IDPUSH, identity sync (when meaning this product)
 
 **Digitale Prüfungsumgebung (DPU)**:
@@ -61,3 +61,33 @@ _Avoid_: Next-Exam (when meaning the programme), exam mode
 **Technischer Kinderschutz**:
 The technical measures (web filter, blocked app installation) enforced through MDM on devices from the device initiative, which guardians can switch off in the Bildungsportal.
 _Avoid_: Jugendschutzfilter, child safety (when meaning pedagogical or legal child protection)
+
+## Rights and documentation block
+
+**Berechtigungskonzept**:
+The plan of which group gets which access to which resource (folder, file share, printer); the permission matrix documents it.
+_Avoid_: rights management, Rechteverwaltung
+
+**Berechtigung**:
+A single access entry on one resource: an NTFS entry, a share permission or a printer permission.
+_Avoid_: right, ACL (when meaning one entry)
+
+**Schul-IT-Dokumentation**:
+A school's IT documentation following the BMB "Vorgaben zur IT-Dokumentation" (general, network, domain services, hardware), which the Bildungsdirektion can demand.
+_Avoid_: IT-Doku, network documentation (when meaning the whole)
+
+**Referat für IT-Systembetreuung**:
+The department of a Bildungsdirektion that sets configuration standards for school IT, approves larger IT purchases and must be told of security incidents.
+_Avoid_: Bildungsdirektion (when meaning this department), IT support
+
+**Demo**:
+Something the lecturer shows and students watch, because it cannot be run in the lab (ID Push, Intune, cloud tenants).
+_Avoid_: lab (when students only watch)
+
+**Kontobereitstellung**:
+How an account comes into a directory or cloud tenant (script from the school administration export, ID Push, directory sync to the cloud, CSV upload).
+_Avoid_: provisioning (in German text), sync (when meaning sign-in)
+
+**Anmeldung über das Bildungsportal**:
+How a person signs in to a partner service through the Bildungsportal; it does not create the account in that service.
+_Avoid_: SSO account, Bildungsportal account (when meaning the account in the tenant)

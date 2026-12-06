@@ -1,5 +1,5 @@
 +++
-title = "Sicherheitsprüfung und Berechtigungen"
+title = "Sicherheitsprüfung"
 weight = 40
 +++
 
@@ -9,9 +9,9 @@ weight = 40
 Die Befehle wurden noch **nicht** im Proxmox-Labor ausgeführt. *Geplant für:* Windows Server 2025 Evaluation (deutsche Oberfläche), Debian 13. *Getestet am: offen.*
 {{% /callout %}}
 
-## Teil 1: Die Checkliste prüfen (30 min)
+## Die Checkliste prüfen (45 min)
 
-Die Lehrperson schlägt unten eine **Sicherheits-Checkliste** für Schulserver vor. Ihr habt zwei Aufgaben:
+Die Lehrperson schlägt unten eine **Sicherheits-Checkliste** für Schulserver vor. Die Punkte 11–13 kommen aus dem Sicherheitskonzept, das das BMB von Bundesschulen verlangt (Rundschreiben 29/2024, siehe [Theorie]({{% relref "theory" %}}#6-standardisierung-wer-entscheidet-was)). Ihr habt zwei Aufgaben:
 
 1. Die Checkliste auf **eurem** Windows-Server abarbeiten und das Ergebnis eintragen.
 2. Die **Checkliste selbst** prüfen: Welcher Punkt passt für eure Rolle **nicht**, welcher **fehlt**? Eine Checkliste, die niemand kritisiert, wird abgehakt, ohne dass jemand nachdenkt.
@@ -29,6 +29,10 @@ Linux-Welt (`.21`–`.28`): **optional**, wer früher fertig ist. Befehle in der
 | 7 | **Administratoren:** nur die vorgesehenen Konten | `Get-LocalGroupMember Administratoren` (auf Mitgliedsservern; Gruppe heißt auf englischen Systemen `Administrators`) | `getent group sudo` |
 | 8 | **Updates:** letzte Installation nicht älter als ein Monat | `Get-HotFix \| Sort-Object InstalledOn -Descending \| Select-Object -First 3` | `apt list --upgradable` |
 | 9 | **Virenschutz** aktiv und aktuell | `Get-MpComputerStatus \| Select-Object RealTimeProtectionEnabled, AntivirusSignatureLastUpdated` | – |
+| 10 | **Berechtigungen aus Kapitel 5:** keine Freigabe und kein Ordner mit *Jeder*/*Benutzer* – Ändern, Abgabeordner nicht auflistbar | `Get-SmbShareAccess -Name Klassen`, `icacls C:\Freigaben\Klassen\1A\Abgabe` | `testparm -s`, `getfacl /srv/freigaben/klassen/1a/abgabe` |
+| 11 | **Mehrfaktor-Anmeldung** für privilegierte Zugänge, die aus dem Internet erreichbar sind (BMB-Sicherheitskonzept) | Ist der Server aus dem Internet erreichbar? Welche Administratorkonten gibt es? (im Labor: nein; Antwort begründen) | ebenso |
+| 12 | **Datensicherung** am Standort, Wiederherstellung geübt (BMB-Sicherheitskonzept) | Gibt es eine Sicherung außer dem Proxmox-Snapshot? (`Get-WindowsFeature Windows-Server-Backup`) | Gibt es eine Sicherung von `/etc` und den Daten? |
+| 13 | **Dokumentation** vorhanden und aktuell (BMB-Vorgaben zur IT-Dokumentation) | Steht der Server mit IP, Software und Aufbewahrungsort der Zugangsdaten in eurer Schul-IT-Dokumentation (Hausaufgabe 5)? | ebenso |
 
 **Ergebnis je Team** (in die gemeinsame Tabelle der Lehrperson und ins eigene Portfolio):
 
@@ -40,29 +44,3 @@ Dazu **mindestens ein Punkt, der fehlt**. Anregungen: Sicherung und Wiederherste
 {{% callout style="info" title="Änderungen nur mit Rollback" %}}
 Schließt ihr einen Port oder schaltet ihr einen Dienst ab, kann das die Rolle eines anderen Teams treffen (Domänenbeitritt, Druck, Freigaben). Jede Änderung mit Befehl **und** Rollback notieren, danach den Abnahmetest eurer Rolle aus Kapitel 4 wiederholen.
 {{% /callout %}}
-
-## Teil 2: Berechtigungen auf einem Ordner (15 min)
-
-Ein Ordner mit Unterrichtsmaterial der 1A: **Schüler dürfen lesen, Lehrende dürfen ändern.** Diesmal ausdrücklich **mit der grafischen Oberfläche** (Explorer). So arbeiten die meisten Lehrenden-Teams im Alltag. Geprüft wird mit PowerShell.
-
-1. Ordner anlegen: `C:\Klassen\1A-Material`.
-2. Explorer → Rechtsklick auf den Ordner → *Eigenschaften* → Registerkarte **Sicherheit** → *Erweitert*.
-3. **Vererbung deaktivieren** → *Vererbte Berechtigungen in explizite Berechtigungen konvertieren*. Danach den Eintrag *Benutzer* (`BUILTIN\Benutzer`) **entfernen**. `SYSTEM` und `Administratoren` bleiben.
-4. *Hinzufügen* → Prinzipal `WINSCHULE\GG-Klasse-1A` → **Lesen, Ausführen** (umfasst *Ordnerinhalt anzeigen* und *Lesen*).
-5. *Hinzufügen* → Prinzipal `WINSCHULE\GG-Lehrende` → **Ändern**.
-6. Übernehmen, Fenster schließen.
-
-**Prüfen:**
-
-```powershell
-(Get-Acl C:\Klassen\1A-Material).Access |
-    Format-Table IdentityReference, FileSystemRights, AccessControlType, IsInherited -AutoSize
-```
-
-Erwartet: `WINSCHULE\GG-Klasse-1A` mit `ReadAndExecute, Synchronize`, `WINSCHULE\GG-Lehrende` mit `Modify, Synchronize`, `IsInherited` überall `False`, kein Eintrag für `BUILTIN\Benutzer` oder `Jeder`.
-
-**Zurücknehmen:** Ordner löschen (`Remove-Item C:\Klassen\1A-Material -Recurse`), oder in *Erweitert* die Vererbung wieder aktivieren und die beiden Einträge entfernen.
-
-Team 7 (`.16`, nicht in der Domäne): mit lokalen Gruppen `Schueler-1A` und `Lehrende` (`New-LocalGroup`) statt der Domänengruppen. Team 3 arbeitet auf dem Domänencontroller.
-
-**Frage zum Mitnehmen:** Was ändert sich, wenn dieser Ordner über eine **Freigabe** erreichbar ist? (Es gelten Freigabe- **und** NTFS-Rechte, das strengere gewinnt; siehe [Rollenkarte Dateifreigaben]({{% relref "/04-server-administration/roles/file-shares" %}}).) Und wie würde ID Push die Gruppe `GG-Klasse-1A` im neuen Schuljahr verändern?

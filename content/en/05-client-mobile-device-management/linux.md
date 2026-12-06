@@ -1,5 +1,5 @@
 +++
-title = "Linux counterpart"
+title = "Comparison: Linux world and Google"
 weight = 40
 +++
 
