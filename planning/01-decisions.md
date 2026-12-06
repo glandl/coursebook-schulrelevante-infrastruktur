@@ -4,7 +4,7 @@ Status: agreed with the author. Change a decision here first, then adapt the wor
 
 ## Course
 - **Title:** DE "Schulrelevante Infrastruktur" / EN "School-related IT Infrastructure"
-- **Author:** Gerald Landl (only author, no institution named). Licence CC BY-SA 4.0.
+- **Author:** Gerald Landl (only author, no institution named). Licence CC BY-NC-ND 4.0 since 2026-12-06 (before: CC BY-SA 4.0), plus an additional permission: teachers may adapt the content for their own courses and give it to their course participants, but not publish it; participants may adapt templates, commands and scripts for their assignments. Wording on the About page (DE authoritative).
 - **Audience:** Lehramt Informatik und digitale Grundbildung, Linz (Austria). Basic networking knowledge, no assumed Linux knowledge.
 - **Wording:** write "Lehrenden-Teams" for the people running school IT, not "Lehrende im Nebenamt".
 - **Tone:** technical and practical, with a school-context lens (admin perspective, communication with staff, parents, school board).
