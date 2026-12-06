@@ -26,8 +26,8 @@ Legend for status:
 | 02 Networking I | Draft (lab untested) | Skeleton, homework translated (draft) |
 | 03 Networking II (self-study) | Draft 2026-11-15 (theory, optional lab with solutions, security, sources; homework/exercise/doc task removed) | Draft (machine-translated mirror, 2026-11-15) |
 | 04 Server roles: Windows and Linux | Draft 2026-11-15 (index, learning goals, Proxmox access, 8 role cards, role runbook, presentation, security, sources; untested) | Draft (machine-translated mirror, 2026-11-15) |
-| 05 Client & mobile device management | Skeleton | Skeleton |
-| 06 IT security & data protection (capstone) | Skeleton | Skeleton |
+| 05 Client & mobile device management | Draft 2026-12-06 (index, learning goals, theory, lab, Linux counterpart, documentation task, homework, security, sources; untested) | Skeleton (`linux.md` added, `exercise.md` removed) |
+| 06 IT security & data protection (capstone) | Draft 2026-12-06 (index, learning goals, theory, Next-Exam lab, security review, capstone, documentation task, security, sources; untested, legal review open) | Skeleton (`security-review.md` added, `exercise.md` removed) |
 
 ## Chapter 01 pages (DE)
 
@@ -116,6 +116,14 @@ Carried over from before the 05.10.2026 session; not re-checked since.
 ## Chapters 03 and 04 (2026-11-15)
 
 Rewritten after the grilling session (see `01-decisions.md`, "Server-roles block"). Chapter 3 DE was machine-garbled and is now a fresh self-study draft. Chapter 4 DE has role cards (goals, acceptance tests, pitfalls, primary sources), not step-by-step guides. Everything is marked "ungeprüft". `integration.md` and `ad-cs-demo.md` drafted the same day. EN mirror of both chapters done the same day (machine-translated, author review open). Open: Packet Tracer test of the ch3 VLAN/ACL lab.
+
+## Chapters 05 and 06 (2026-12-06)
+
+Drafted in German after the BMB-services decision (see `01-decisions.md`, "BMB services"). The decision's primary-source check of 2026-11-30 was not recorded in the repo, so the facts were re-checked in a web search on 2026-12-06. Anything not confirmed there is marked "ungeprüft" on the page: ID Push internals and whether it can target Samba AD/OpenLDAP (this is left open on purpose, it is the capstone ADR question), Intune trial limits, the enrollment flow for initiative devices, the eduvidual login path, Next-Exam UI names and the version string 2.1.3, the responsibility table in the ch6 theory. Every lab is marked "ungeprüft".
+
+Structure changes: ch5 `exercise.md` → `linux.md` (Linux counterpart); ch6 `exercise.md` → `security-review.md`; ch6 capstone weight 30 → 45 (timetable order). Same files added/removed in EN as skeletons. Also updated: preparation checklist (units 5 and 6), rubric (portfolio table per chapter), glossary (BMB terms).
+
+Lab design choices not spelled out in the decision: the simulated ID Push import is run once by team 3 on both DCs (one job, like the real client); each other team sets one Kinderschutz setting as a GPO on its own domain-joined server in its own OU; teams 3 and 7 combine all settings into `KS-Geraete-5-Schulstufe` on the Windows test client (team 7's `.16` stays out of the domain). The ch5 documentation task is the change log of the team's GPO; the ch6 documentation task is the Next-Exam entry of the processing register (first part of the capstone register, no ADR).
 
 ## Known issues
 

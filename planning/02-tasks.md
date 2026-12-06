@@ -45,7 +45,7 @@ One chapter per about two weeks, each ready a few days before its session. Each 
   - [x] EN mirror, EN homework/exercise/documentation pages removed (2026-11-15)
   - [ ] Test the VLAN/ACL lab in Packet Tracer 9.0.1
   - [x] Windows Server install and the 16.11. slot: resolved by the server-roles block (servers run on Proxmox)
-  - [ ] Update the rubric/portfolio requirements: no chapter 3 doc task or homework
+  - [x] Update the rubric/portfolio requirements: no chapter 3 doc task or homework (portfolio table in `rubric.md`, 2026-12-06)
   - [ ] Confirm the peer check of the role runbook by another team until 30.11. (added to the ch4 documentation page, not yet agreed)
 - [ ] Ch. 4 Serverrollen: Windows und Linux (16.11. + 23.11., decision 2026-11-15)
   - [x] DE for 16.11.: `_index`, learning goals, Proxmox access, 8 role cards, documentation (role runbook), presentation, security, sources
@@ -55,17 +55,20 @@ One chapter per about two weeks, each ready a few days before its session. Each 
   - [ ] Lecturer: run `planning/proxmox/setup-permissions.sh`, remove the broad student ACLs, create the VM shells for `.23` (Samba AD) and `.27` (FOG) plus two deploy targets, snapshot `clean-start`
   - [ ] Lecturer: test clients (Windows 11 Enterprise Eval, Debian 13 Xfce VM) as templates, note their MACs for the DHCP team
 - [ ] Ch. 5 Client- & MDM (07.12) — identity and devices incl. BMB services (decision 2026-11-30)
-  - [ ] DE pages: `_index` (timetable), learning goals, theory (identity chain, device initiative, Technischer Kinderschutz, Eduthek paragraph), lab (simulated ID Push CSV import, GPO incl. Kinderschutz, Intune walkthrough), Linux comparison, documentation task, homework, security, sources
-  - [ ] Preparation checklist: Next-Exam 2.1.3 teacher **and** student app for 14.12.
+  - [x] DE pages: `_index` (timetable), learning goals, theory (identity chain, device initiative, Technischer Kinderschutz, Eduthek paragraph), lab (simulated ID Push CSV import, GPO incl. Kinderschutz, Intune walkthrough), Linux comparison (`linux.md`, replaces `exercise.md`), documentation task, homework, security, sources (2026-12-06, untested, author review open)
+  - [ ] Author review DE ch5; check the facts marked "ungeprüft" (ID Push internals and Samba/OpenLDAP support, Intune trial limits, enrollment flow, eduvidual login)
+  - [ ] Lecturer: copy `idpush-sim.csv` to `C:\Labor\` on `.12` and `/srv/labor/` on `.23` (format on the lab page, Unix line endings); harmless test `.msi` in `C:\Labor\` on `.17`; Edge offline installer as spare
+  - [x] Preparation checklist: Next-Exam 2.1.3 teacher **and** student app for 14.12. (2026-12-06; check the version string, third-party listings show 2.1.0.x)
   - [ ] Lecturer: CSV for the ID Push simulation (users, roles, classes)
   - [ ] Lecturer: check AD DS `.12` and Samba AD `.23` still run after the block; domain-joined test clients
   - [ ] Intune trial tenant insurance (pre-created tenant + screenshots)
   - [ ] EN mirror after author review
 - [ ] Ch. 6 IT-Sicherheit & Datenschutz plus capstone (14.12) — decision 2026-11-30
-  - [ ] DE pages: `_index` (timetable), learning goals, theory (legal frame, DPU), Next-Exam lab in pairs, security-review checklist + GUI ACL section, capstone (updated requirements, ADR on the ID Push target), security, sources
+  - [x] DE pages: `_index` (timetable), learning goals, theory (legal frame, DPU), Next-Exam lab in pairs, security-review checklist + GUI ACL section (`security-review.md`, replaces `exercise.md`), capstone (updated requirements, ADR on the ID Push target), documentation task (processing-register entry for Next-Exam, part of the capstone), security, sources (2026-12-06, untested, author review open)
+  - [ ] Author review DE ch6 incl. legal review of the theory page (responsibility table is a working hypothesis); decide the capstone deadline
   - [ ] Lecturer: travel router without client isolation for the Next-Exam pairs; test that autodiscovery works on it
   - [ ] Lecturer: test run of Next-Exam 2.1.3 (Windows, macOS, Linux AppImage), fallback on `.19` + test clients
-  - [ ] Update rubric / portfolio requirements: no VLAN plan, no ch3 doc task
+  - [x] Update rubric / portfolio requirements: no VLAN plan, no ch3 doc task (2026-12-06)
   - [ ] EN mirror after author review
 
 ## Rules for every chapter (learned from chapter 1)

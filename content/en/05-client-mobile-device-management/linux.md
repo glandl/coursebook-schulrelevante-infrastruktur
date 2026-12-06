@@ -1,5 +1,5 @@
 +++
-title = "Exercise (school scenario)"
+title = "Linux counterpart"
 weight = 40
 +++
 

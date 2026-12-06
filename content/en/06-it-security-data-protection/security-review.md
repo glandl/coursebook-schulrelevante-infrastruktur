@@ -1,5 +1,5 @@
 +++
-title = "Exercise (school scenario)"
+title = "Security review and permissions"
 weight = 40
 +++
 

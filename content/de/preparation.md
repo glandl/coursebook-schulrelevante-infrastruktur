@@ -60,9 +60,21 @@ Vorher wissen:
 - [ ] **Rollenkarten** überflogen ([Kapitel 4]({{% relref "/04-server-administration" %}})), damit du weißt, welche Rolle dich interessiert.
 - [ ] **Portfolio:** Branch `einheit-04` angelegt.
 
-## Weitere Einheiten
+## Einheit 5: Client- & Mobile Device Management (07.12.2026)
 
-Die Vorbereitung für die weiteren Einheiten wird hier ergänzt, sobald die Kapitel freigegeben sind.
+- [ ] **Browser** und **Proxmox-Zugang** wie in Kapitel 4. Die Maschinen eures Teams laufen noch.
+- [ ] **Rollen-Runbook** aus Kapitel 4 abgegeben (06.12.2026). Ihr braucht es im Lab, um euren Server wiederzufinden.
+- [ ] **Theorie vorab überfliegen:** [Identitätskette]({{% relref "/05-client-mobile-device-management/theory" %}}) und die [Elterninformation Kinderschutz (Windows)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Elterinfo_Kinderschutz_Windows_FIN.pdf).
+- [ ] **Technik vorab lesen:** [Änderungsprotokolle für Geräterichtlinien]({{% relref "/00-documentation/change-logs" %}}).
+- [ ] **Portfolio:** Branch `einheit-05` angelegt.
+
+## Einheit 6: IT-Sicherheit & Datenschutz (14.12.2026)
+
+- [ ] **Next-Exam 2.1.3 installiert, beide Apps:** *Next-Exam Teacher* **und** *Next-Exam Student* ([next-exam.at](https://next-exam.at), [Releases auf GitHub](https://github.com/Bildungsportal/next-exam/releases)), auf deinem Laptop. Beide einmal starten; Windows: Firewall für **private Netzwerke** erlauben; macOS: Bildschirmaufnahme und Bedienungshilfen zulassen. Siehe [Lab]({{% relref "/06-it-security-data-protection/lab" %}}).
+- [ ] **Laptop geladen**, Ladegerät dabei (Prüfungsmodus im Vollbild braucht Akku).
+- [ ] **Hausaufgabe 5** abgegeben (13.12.2026), sie wird in der Einheit besprochen.
+- [ ] **Technik vorab lesen:** [Verarbeitungsverzeichnis (DSGVO) und ADRs]({{% relref "/00-documentation/processing-register-adr" %}}).
+- [ ] **Portfolio:** Branch `capstone` angelegt.
 
 ## Wenn etwas nicht funktioniert
 
