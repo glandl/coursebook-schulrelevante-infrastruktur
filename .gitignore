@@ -2,7 +2,7 @@
 
 # Created by https://www.toptal.com/developers/gitignore/api/hugo
 # Edit at https://www.toptal.com/developers/gitignore?templates=hugo
-
+.vibe/
 ### Hugo ###
 # Generated files by hugo
 public/

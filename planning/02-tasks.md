@@ -54,8 +54,19 @@ One chapter per about two weeks, each ready a few days before its session. Each 
   - [x] EN mirror of chapter 4 (2026-11-15, author review open)
   - [ ] Lecturer: run `planning/proxmox/setup-permissions.sh`, remove the broad student ACLs, create the VM shells for `.23` (Samba AD) and `.27` (FOG) plus two deploy targets, snapshot `clean-start`
   - [ ] Lecturer: test clients (Windows 11 Enterprise Eval, Debian 13 Xfce VM) as templates, note their MACs for the DHCP team
-- [ ] Ch. 5 Client- & MDM (07.12)
-- [ ] Ch. 6 IT-Sicherheit & Datenschutz plus capstone (14.12)
+- [ ] Ch. 5 Client- & MDM (07.12) — identity and devices incl. BMB services (decision 2026-11-30)
+  - [ ] DE pages: `_index` (timetable), learning goals, theory (identity chain, device initiative, Technischer Kinderschutz, Eduthek paragraph), lab (simulated ID Push CSV import, GPO incl. Kinderschutz, Intune walkthrough), Linux comparison, documentation task, homework, security, sources
+  - [ ] Preparation checklist: Next-Exam 2.1.3 teacher **and** student app for 14.12.
+  - [ ] Lecturer: CSV for the ID Push simulation (users, roles, classes)
+  - [ ] Lecturer: check AD DS `.12` and Samba AD `.23` still run after the block; domain-joined test clients
+  - [ ] Intune trial tenant insurance (pre-created tenant + screenshots)
+  - [ ] EN mirror after author review
+- [ ] Ch. 6 IT-Sicherheit & Datenschutz plus capstone (14.12) — decision 2026-11-30
+  - [ ] DE pages: `_index` (timetable), learning goals, theory (legal frame, DPU), Next-Exam lab in pairs, security-review checklist + GUI ACL section, capstone (updated requirements, ADR on the ID Push target), security, sources
+  - [ ] Lecturer: travel router without client isolation for the Next-Exam pairs; test that autodiscovery works on it
+  - [ ] Lecturer: test run of Next-Exam 2.1.3 (Windows, macOS, Linux AppImage), fallback on `.19` + test clients
+  - [ ] Update rubric / portfolio requirements: no VLAN plan, no ch3 doc task
+  - [ ] EN mirror after author review
 
 ## Rules for every chapter (learned from chapter 1)
 - [ ] Session timetable in the chapter `_index.md` sums to 255 min (08:45-13:00) including two 15-min breaks, net about 3 h 45 min
